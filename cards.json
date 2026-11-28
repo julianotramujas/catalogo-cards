@@ -18935,7 +18935,7 @@
     "raridade": "Especial",
     "tipo": "Jogador",
     "preco": 40.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-005-hugo-ekitike.png",
     "status": "Disponível"
   },
@@ -18949,7 +18949,7 @@
     "raridade": "Especial",
     "tipo": "Jogador",
     "preco": 40.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-006-felix-nmecha.png",
     "status": "Disponível"
   },
@@ -19033,7 +19033,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-012-gabriel-magalhaes.jpg",
     "status": "Disponível"
   },
@@ -20349,7 +20349,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-106-alex-toth.jpg",
     "status": "Disponível"
   },
@@ -21763,7 +21763,7 @@
     "raridade": "Edição Limitada",
     "tipo": "Jogador",
     "preco": 12.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-207-antony.jpg",
     "status": "Disponível"
   },
@@ -23541,7 +23541,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/ma27-334-lucas-chevalier.jpg",
     "status": "Disponível"
   },
@@ -23765,7 +23765,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-350-illia-zabarnyi.jpg",
     "status": "Disponível"
   },
@@ -23877,7 +23877,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-358-soumaila-diabate.jpg",
     "status": "Disponível"
   },

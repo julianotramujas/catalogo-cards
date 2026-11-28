@@ -18977,7 +18977,7 @@
     "raridade": "Especial",
     "tipo": "Jogador",
     "preco": 40.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-008-michael-olise.png",
     "status": "Disponível"
   },
@@ -19117,7 +19117,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-018-eberechi-eze.jpg",
     "status": "Disponível"
   },
@@ -19257,7 +19257,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-028-gianluigi-donnarumma.jpg",
     "status": "Disponível"
   },
@@ -19831,7 +19831,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-069-boubacar-kamara.jpg",
     "status": "Disponível"
   },
@@ -20349,7 +20349,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-106-alex-toth.jpg",
     "status": "Disponível"
   },
@@ -20363,7 +20363,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-107-justin-kluivert.jpg",
     "status": "Disponível"
   },
@@ -20923,7 +20923,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-147-franco-mastantuono.jpg",
     "status": "Disponível"
   },
@@ -20979,7 +20979,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-151-gonzalo-garcia.jpg",
     "status": "Disponível"
   },
@@ -21343,7 +21343,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-177-koke.jpg",
     "status": "Disponível"
   },
@@ -21581,7 +21581,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-194-marc-roca.jpg",
     "status": "Disponível"
   },
@@ -22897,7 +22897,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-288-ibrahim-maz.jpg",
     "status": "Disponível"
   },
@@ -23457,7 +23457,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-328-bruma.jpg",
     "status": "Disponível"
   },
@@ -23877,7 +23877,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-358-soumaila-diabate.jpg",
     "status": "Disponível"
   },
@@ -24171,7 +24171,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-379-esmir-bajraktarevic.jpg",
     "status": "Disponível"
   },
@@ -24619,7 +24619,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-411-marten-de-roon.jpg",
     "status": "Disponível"
   },
@@ -24661,7 +24661,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-414-mario-pasalic.jpg",
     "status": "Disponível"
   },
@@ -24857,7 +24857,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-428-strahinja-pavlovic.jpg",
     "status": "Disponível"
   },

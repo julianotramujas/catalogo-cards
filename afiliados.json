@@ -89,5 +89,26 @@
   "imagem": "assets/imagens-afiliados/af-bigcaixa-cards.png",
   "link": "https://meli.la/1bY9xR8",
   "ativo": true
+  },
+  {
+  "id": 14,
+  "nome": "Fichário Álbum Para Cards - 900 Cards",
+  "imagem": "assets/imagens-afiliados/af-fichario-900cards.png",
+  "link": "https://meli.la/1SRpN9i",
+  "ativo": true
+  },
+  {
+  "id": 15,
+  "nome": "Fichário Álbum Para Cards - 1080 Cards",
+  "imagem": "assets/imagens-afiliados/af-fichario-1080cards.png",
+  "link": "https://meli.la/1FBiVfX",
+  "ativo": true
+  },
+  {
+  "id": 16,
+  "nome": "100 Folhas Plástica P/ Pasta Fichário",
+  "imagem": "assets/imagens-afiliados/af-100folhas-plasticas.png",
+  "link": "https://meli.la/2GjeiSM",
+  "ativo": true
   }
 ]

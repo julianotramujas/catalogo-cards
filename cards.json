@@ -19075,7 +19075,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-015-martin-zubimendi.jpg",
     "status": "Disponível"
   },
@@ -19257,7 +19257,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-028-gianluigi-donnarumma.jpg",
     "status": "Disponível"
   },
@@ -20069,7 +20069,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-086-dominik-szoboszlai.jpg",
     "status": "Disponível"
   },
@@ -20125,7 +20125,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-090-victor-munoz.jpg",
     "status": "Disponível"
   },
@@ -20433,7 +20433,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 5,
+    "estoque": 4,
     "imagem": "assets/cards/ma27-112-evanilson.jpg",
     "status": "Disponível"
   },
@@ -20601,7 +20601,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-124-fermin-lopez.jpg",
     "status": "Disponível"
   },
@@ -20629,7 +20629,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 5,
+    "estoque": 4,
     "imagem": "assets/cards/ma27-126-gavi.jpg",
     "status": "Disponível"
   },
@@ -21581,7 +21581,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-194-marc-roca.jpg",
     "status": "Disponível"
   },
@@ -21623,7 +21623,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-197-giovani-lo-celso.jpg",
     "status": "Disponível"
   },
@@ -22365,7 +22365,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-250-nicolas-seiwald.jpg",
     "status": "Disponível"
   },
@@ -23373,7 +23373,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-322-leandro-barreiro.jpg",
     "status": "Disponível"
   },

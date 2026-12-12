@@ -25557,7 +25557,7 @@
     "raridade": "Raro",
     "tipo": "Jogador",
     "preco": 45.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-478-manuel-neuer.jpg",
     "status": "Disponível"
   },

@@ -8860,20 +8860,6 @@
     "status": "Disponível"
   },
   {
-    "id": 634,
-    "colecao": "Copa2018",
-    "numero": "BS-008",
-    "nome": "Angel Di Maria",
-    "pais": "Argentina",
-    "categoria": "Copa 2018",
-    "raridade": "Normal",
-    "tipo": "Jogador",
-    "preco": 3.50,
-    "estoque": 1,
-    "imagem": "assets/cards/bs-008-angel-di-maria.jpg",
-    "status": "Disponível"
-  },
-  {
     "id": 635,
     "colecao": "Copa2018",
     "numero": "BS-012",
@@ -8941,20 +8927,6 @@
     "preco": 3.50,
     "estoque": 1,
     "imagem": "assets/cards/bs-018-mauro-icardi.jpg",
-    "status": "Disponível"
-  },
-  {
-    "id": 641,
-    "colecao": "Copa2018",
-    "numero": "BS-048",
-    "nome": "Coutinho",
-    "pais": "Brasil",
-    "categoria": "Copa 2018",
-    "raridade": "Normal",
-    "tipo": "Jogador",
-    "preco": 3.50,
-    "estoque": 1,
-    "imagem": "assets/cards/bs-048-coutinho.jpg",
     "status": "Disponível"
   },
   {
@@ -19257,7 +19229,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-028-gianluigi-donnarumma.jpg",
     "status": "Disponível"
   },
@@ -19327,7 +19299,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-033-rodri.jpg",
     "status": "Disponível"
   },
@@ -19425,7 +19397,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-040-erling-haaland.jpg",
     "status": "Disponível"
   },
@@ -20405,7 +20377,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-110-rayan.jpg",
     "status": "Disponível"
   },
@@ -20447,7 +20419,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 5,
+    "estoque": 4,
     "imagem": "assets/cards/ma27-113-rayan.jpg",
     "status": "Disponível"
   },
@@ -20657,7 +20629,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-128-lamine-yamal.jpg",
     "status": "Disponível"
   },
@@ -20727,7 +20699,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-133-raphinha.jpg",
     "status": "Disponível"
   },
@@ -20769,7 +20741,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-136-thibaut-courtois.jpg",
     "status": "Disponível"
   },
@@ -20811,7 +20783,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-139-cucurella.jpg",
     "status": "Disponível"
   },
@@ -20909,7 +20881,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-146-kylian-mbappe.jpg",
     "status": "Disponível"
   },
@@ -20937,7 +20909,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-148-vini-jr.jpg",
     "status": "Disponível"
   },
@@ -20965,7 +20937,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/ma27-150-rodrygo.jpg",
     "status": "Disponível"
   },
@@ -21917,7 +21889,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-218-michael-olise.jpg",
     "status": "Disponível"
   },
@@ -21945,7 +21917,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-220-harry-kane.jpg",
     "status": "Disponível"
   },
@@ -21973,7 +21945,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 7,
+    "estoque": 6,
     "imagem": "assets/cards/ma27-222-michael-olise.jpg",
     "status": "Disponível"
   },
@@ -23345,7 +23317,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-320-richard-rios.jpg",
     "status": "Disponível"
   },
@@ -23555,7 +23527,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-335-marquinhos.jpg",
     "status": "Disponível"
   },
@@ -23583,7 +23555,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-337-achraf-hakimi.jpg",
     "status": "Disponível"
   },
@@ -23709,7 +23681,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-346-ousmane-dembele.jpg",
     "status": "Disponível"
   },
@@ -24913,7 +24885,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/ma27-432-luka-modric.jpg",
     "status": "Disponível"
   },
@@ -24941,7 +24913,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/ma27-434-christian-pulisic.jpg",
     "status": "Disponível"
   },
@@ -25319,7 +25291,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 5,
+    "estoque": 4,
     "imagem": "assets/cards/ma27-461-erling-haaland.jpg",
     "status": "Disponível"
   },
@@ -25361,7 +25333,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-464-vini-jr.jpg",
     "status": "Disponível"
   },
@@ -25473,7 +25445,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 4,
+    "estoque": 3,
     "imagem": "assets/cards/ma27-472-florian-wirtz.jpg",
     "status": "Disponível"
   },
@@ -25501,7 +25473,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 7,
+    "estoque": 6,
     "imagem": "assets/cards/ma27-474-jude-bellingham.jpg",
     "status": "Disponível"
   },

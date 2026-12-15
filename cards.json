@@ -1,7 +1,7 @@
 [
   {
     "id": 625,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-01",
     "nome": "Lionel Messi",
     "pais": "Argentina",
@@ -15,7 +15,7 @@
   },
   {
     "id": 626,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-02",
     "nome": "Vinicius Júnior",
     "pais": "Brasil",
@@ -29,7 +29,7 @@
   },
   {
     "id": 627,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-03",
     "nome": "Mohamed Salah",
     "pais": "Egito",
@@ -43,7 +43,7 @@
   },
   {
     "id": 628,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-04",
     "nome": "Harry Kane",
     "pais": "Inglaterra",
@@ -57,7 +57,7 @@
   },
   {
     "id": 629,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-05",
     "nome": "Kylian Mbappe",
     "pais": "França",
@@ -71,7 +71,7 @@
   },
   {
     "id": 630,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-06",
     "nome": "Heungmin Son",
     "pais": "Coréia do Sul",
@@ -85,7 +85,7 @@
   },
   {
     "id": 631,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-07",
     "nome": "Erling Haaland",
     "pais": "Noruega",
@@ -99,7 +99,7 @@
   },
   {
     "id": 632,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-08",
     "nome": "Cristiano Ronaldo",
     "pais": "Portugal",
@@ -113,7 +113,7 @@
   },
   {
     "id": 633,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GB-09",
     "nome": "Lamine Yamal",
     "pais": "Espanha",
@@ -127,7 +127,7 @@
   },
   {
     "id": 415,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-010",
     "nome": "Rayan Ait-Nouri",
     "pais": "Argélia",
@@ -141,7 +141,7 @@
   },
   {
     "id": 416,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-011",
     "nome": "Team Logo",
     "pais": "Argélia",
@@ -155,7 +155,7 @@
   },
   {
     "id": 417,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-012",
     "nome": "Riyad Mahrez",
     "pais": "Argélia",
@@ -169,7 +169,7 @@
   },
   {
     "id": 1,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-013",
     "nome": "Alexis Guendouz",
     "pais": "Argélia",
@@ -183,7 +183,7 @@
   },
   {
     "id": 2,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-014",
     "nome": "Ramy Bensebaini",
     "pais": "Argélia",
@@ -197,7 +197,7 @@
   },
   {
     "id": 3,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-015",
     "nome": "Youcef Atal",
     "pais": "Argélia",
@@ -211,7 +211,7 @@
   },
   {
     "id": 4,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-016",
     "nome": "Aissa Mandi",
     "pais": "Argélia",
@@ -225,7 +225,7 @@
   },
   {
     "id": 5,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-017",
     "nome": "Nabil Bentaleb",
     "pais": "Argélia",
@@ -239,7 +239,7 @@
   },
   {
     "id": 6,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-018",
     "nome": "Said Benrahma",
     "pais": "Argélia",
@@ -253,7 +253,7 @@
   },
   {
     "id": 7,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-019",
     "nome": "Amine Gouiri",
     "pais": "Argélia",
@@ -267,7 +267,7 @@
   },
   {
     "id": 8,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-020",
     "nome": "Mohamend Amoura",
     "pais": "Argélia",
@@ -281,7 +281,7 @@
   },
   {
     "id": 9,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-021",
     "nome": "Baghdad Bounedjah",
     "pais": "Argélia",
@@ -295,7 +295,7 @@
   },
   {
     "id": 418,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-022",
     "nome": "Julian Alvarez",
     "pais": "Argentina",
@@ -309,7 +309,7 @@
   },
   {
     "id": 419,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-023",
     "nome": "Team Logo",
     "pais": "Argentina",
@@ -323,7 +323,7 @@
   },
   {
     "id": 420,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-024",
     "nome": "Lionel Messi",
     "pais": "Argentina",
@@ -337,7 +337,7 @@
   },
   {
     "id": 10,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-025",
     "nome": "Emiliano Martinez",
     "pais": "Argentina",
@@ -351,7 +351,7 @@
   },
   {
     "id": 11,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-026",
     "nome": "Nahuel Molina",
     "pais": "Argentina",
@@ -365,7 +365,7 @@
   },
   {
     "id": 12,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-027",
     "nome": "Cristian Romero",
     "pais": "Argentina",
@@ -379,7 +379,7 @@
   },
   {
     "id": 13,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-028",
     "nome": "Nicolas Otamendi",
     "pais": "Argentina",
@@ -393,7 +393,7 @@
   },
   {
     "id": 14,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-029",
     "nome": "Enzo Fernandez",
     "pais": "Argentina",
@@ -407,7 +407,7 @@
   },
   {
     "id": 15,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-030",
     "nome": "Alexis Mac Allister",
     "pais": "Argentina",
@@ -421,7 +421,7 @@
   },
   {
     "id": 16,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-031",
     "nome": "Rodrigo de Paul",
     "pais": "Argentina",
@@ -435,7 +435,7 @@
   },
   {
     "id": 17,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-032",
     "nome": "Giuliano Simeone",
     "pais": "Argentina",
@@ -449,7 +449,7 @@
   },
    {
     "id": 18,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-033",
     "nome": "Lautaro Martinez",
     "pais": "Argentina",
@@ -463,7 +463,7 @@
   },
   {
     "id": 421,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-034",
     "nome": "Harry Souttar",
     "pais": "Austrália",
@@ -477,7 +477,7 @@
   },
   {
     "id": 422,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-035",
     "nome": "Team Logo",
     "pais": "Austrália",
@@ -491,7 +491,7 @@
   },
   {
     "id": 423,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-036",
     "nome": "Mathew Ryan",
     "pais": "Austrália",
@@ -505,7 +505,7 @@
   },
   {
     "id": 19,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-037",
     "nome": "Alessandro Circati",
     "pais": "Austrália",
@@ -519,7 +519,7 @@
   },
   {
     "id": 20,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-038",
     "nome": "Jordan Bos",
     "pais": "Austrália",
@@ -533,7 +533,7 @@
   },
   {
     "id": 21,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-039",
     "nome": "Lewis Miller",
     "pais": "Austrália",
@@ -547,7 +547,7 @@
   },
   {
     "id": 22,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-040",
     "nome": "Milos Degenek",
     "pais": "Austrália",
@@ -561,7 +561,7 @@
   },
   {
     "id": 23,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-041",
     "nome": "Jackson Irvine",
     "pais": "Austrália",
@@ -575,7 +575,7 @@
   },
   {
     "id": 24,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-042",
     "nome": "Riley McGree",
     "pais": "Austrália",
@@ -589,7 +589,7 @@
   },
   {
     "id": 25,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-043",
     "nome": "Aiden O'Neill",
     "pais": "Austrália",
@@ -603,7 +603,7 @@
   },
   {
     "id": 26,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-044",
     "nome": "Connor Metcalfe",
     "pais": "Austrália",
@@ -617,7 +617,7 @@
   },
   {
     "id": 27,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-045",
     "nome": "Craig Goodwin",
     "pais": "Austrália",
@@ -631,7 +631,7 @@
   },
   {
     "id": 424,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-046",
     "nome": "Marko Arnautovic",
     "pais": "Austria",
@@ -645,7 +645,7 @@
   },
   {
     "id": 425,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-047",
     "nome": "Team Logo",
     "pais": "Austria",
@@ -659,7 +659,7 @@
   },
   {
     "id": 426,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-048",
     "nome": "David Alaba",
     "pais": "Austria",
@@ -673,7 +673,7 @@
   },
   {
     "id": 28,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-049",
     "nome": "Alexander Schlager",
     "pais": "Austria",
@@ -686,7 +686,7 @@
     "status": "Disponível"
   },{
     "id": 29,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-050",
     "nome": "Kevin Danso",
     "pais": "Austria",
@@ -699,7 +699,7 @@
     "status": "Disponível"
   },{
     "id": 30,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-051",
     "nome": "Philipp Lienhart",
     "pais": "Austria",
@@ -713,7 +713,7 @@
   },
   {
     "id": 31,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-052",
     "nome": "Konrad Laimer",
     "pais": "Austria",
@@ -727,7 +727,7 @@
   },
   {
     "id": 32,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-053",
     "nome": "Nicolas Seiwald",
     "pais": "Austria",
@@ -741,7 +741,7 @@
   },
   {
     "id": 33,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-054",
     "nome": "Marcel Sabitzer",
     "pais": "Austria",
@@ -755,7 +755,7 @@
   },
   {
     "id": 34,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-055",
     "nome": "Florian Grillitsch",
     "pais": "Austria",
@@ -769,7 +769,7 @@
   },
   {
     "id": 35,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-056",
     "nome": "Christoph Baumgartner",
     "pais": "Austria",
@@ -783,7 +783,7 @@
   },
   {
     "id": 36,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-057",
     "nome": "Michael Gregoritsch",
     "pais": "Austria",
@@ -797,7 +797,7 @@
   },
   {
     "id": 427,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-058",
     "nome": "Youri Tielemans",
     "pais": "Belgica",
@@ -811,7 +811,7 @@
   },
   {
     "id": 428,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-059",
     "nome": "Team Logo",
     "pais": "Belgica",
@@ -825,7 +825,7 @@
   },
   {
     "id": 429,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-060",
     "nome": "Kevin de Bruyne",
     "pais": "Belgica",
@@ -839,7 +839,7 @@
   },
   {
     "id": 37,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-061",
     "nome": "Thibaut Courtois",
     "pais": "Belgica",
@@ -853,7 +853,7 @@
   },
   {
     "id": 38,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-062",
     "nome": "Arthur Theate",
     "pais": "Belgica",
@@ -867,7 +867,7 @@
   },
   {
     "id": 39,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-063",
     "nome": "Timothy Castagne",
     "pais": "Belgica",
@@ -881,7 +881,7 @@
   },
   {
     "id": 40,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-064",
     "nome": "Maxim de Cuyper",
     "pais": "Belgica",
@@ -895,7 +895,7 @@
   },
   {
     "id": 41,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-065",
     "nome": "Amadou Onana",
     "pais": "Belgica",
@@ -909,7 +909,7 @@
   },
   {
     "id": 42,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-066",
     "nome": "Jeremy Doku",
     "pais": "Belgica",
@@ -923,7 +923,7 @@
   },
   {
     "id": 43,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-067",
     "nome": "Charles De Ketelaere",
     "pais": "Belgica",
@@ -937,7 +937,7 @@
   },
   {
     "id": 44,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-068",
     "nome": "Leandro Trossard",
     "pais": "Belgica",
@@ -951,7 +951,7 @@
   },
   {
     "id": 45,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-069",
     "nome": "Romelu Lukaku",
     "pais": "Belgica",
@@ -965,7 +965,7 @@
   },
   {
     "id": 430,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-070",
     "nome": "Marquinhos",
     "pais": "Brasil",
@@ -979,7 +979,7 @@
   },
   {
     "id": 431,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-071",
     "nome": "Team Logo",
     "pais": "Brasil",
@@ -993,7 +993,7 @@
   },
   {
     "id": 432,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-072",
     "nome": "Vinicius Júnior",
     "pais": "Brasil",
@@ -1007,7 +1007,7 @@
   },
   {
     "id": 46,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-073",
     "nome": "Alisson",
     "pais": "Brasil",
@@ -1021,7 +1021,7 @@
   },
   {
     "id": 47,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-074",
     "nome": "Danilo",
     "pais": "Brasil",
@@ -1035,7 +1035,7 @@
   },
   {
     "id": 48,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-075",
     "nome": "Éder Militão",
     "pais": "Brasil",
@@ -1049,7 +1049,7 @@
   },
   {
     "id": 49,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-076",
     "nome": "Gabriel Magalhães",
     "pais": "Brasil",
@@ -1063,7 +1063,7 @@
   },
   {
     "id": 50,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-077",
     "nome": "Casemiro",
     "pais": "Brasil",
@@ -1077,7 +1077,7 @@
   },
   {
     "id": 51,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-078",
     "nome": "Bruno Guimarães",
     "pais": "Brasil",
@@ -1091,7 +1091,7 @@
   },
   {
     "id": 52,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-079",
     "nome": "Rodrygo",
     "pais": "Brasil",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": 53,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-080",
     "nome": "Matheus Cunha",
     "pais": "Brasil",
@@ -1119,7 +1119,7 @@
   },
   {
     "id": 54,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-081",
     "nome": "Raphinha",
     "pais": "Brasil",
@@ -1133,7 +1133,7 @@
   },
   {
     "id": 433,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-082",
     "nome": "Jonathan David",
     "pais": "Canadá",
@@ -1147,7 +1147,7 @@
   },
   {
     "id": 434,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-083",
     "nome": "Team Logo",
     "pais": "Canadá",
@@ -1161,7 +1161,7 @@
   },
   {
     "id": 435,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-084",
     "nome": "Alphonso Davies",
     "pais": "Canadá",
@@ -1175,7 +1175,7 @@
   },
   {
     "id": 55,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-085",
     "nome": "Dayne St Clair",
     "pais": "Canadá",
@@ -1189,7 +1189,7 @@
   },
   {
     "id": 56,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-086",
     "nome": "Richie Laryea",
     "pais": "Canadá",
@@ -1203,7 +1203,7 @@
   },
   {
     "id": 57,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-087",
     "nome": "Derek Cornelius",
     "pais": "Canadá",
@@ -1217,7 +1217,7 @@
   },
   {
     "id": 58,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-088",
     "nome": "Stephen Eustaquio",
     "pais": "Canadá",
@@ -1231,7 +1231,7 @@
   },
   {
     "id": 59,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-089",
     "nome": "Ismael Kone",
     "pais": "Canadá",
@@ -1245,7 +1245,7 @@
   },
   {
     "id": 60,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-090",
     "nome": "Jonathan Osorio",
     "pais": "Canadá",
@@ -1259,7 +1259,7 @@
   },
   {
     "id": 61,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-091",
     "nome": "Jacob Shaffelburg",
     "pais": "Canadá",
@@ -1273,7 +1273,7 @@
   },
    {
     "id": 62,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-092",
     "nome": "Tajon Buchanan",
     "pais": "Canadá",
@@ -1287,7 +1287,7 @@
   },
    {
     "id": 63,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-093",
     "nome": "Cyle Larin",
     "pais": "Canadá",
@@ -1301,7 +1301,7 @@
   },
   {
     "id": 436,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-094",
     "nome": "Vozinha",
     "pais": "Cabo Verde",
@@ -1315,7 +1315,7 @@
   },
   {
     "id": 437,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-095",
     "nome": "Team Logo",
     "pais": "Cabo Verde",
@@ -1329,7 +1329,7 @@
   },
   {
     "id": 438,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-096",
     "nome": "Ryan Mendes",
     "pais": "Cabo Verde",
@@ -1343,7 +1343,7 @@
   },
   {
     "id": 64,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-097",
     "nome": "Logan Costa",
     "pais": "Cabo Verde",
@@ -1357,7 +1357,7 @@
   },
   {
     "id": 65,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-098",
     "nome": "Pico",
     "pais": "Cabo Verde",
@@ -1371,7 +1371,7 @@
   },
   {
     "id": 66,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-099",
     "nome": "Steven Moreira",
     "pais": "Cabo Verde",
@@ -1385,7 +1385,7 @@
   },
   {
     "id": 67,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-100",
     "nome": "João Paulo",
     "pais": "Cabo Verde",
@@ -1399,7 +1399,7 @@
   },
   {
     "id": 68,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-101",
     "nome": "Kevin Pina",
     "pais": "Cabo Verde",
@@ -1413,7 +1413,7 @@
   },
   {
     "id": 69,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-102",
     "nome": "Jamiro Monteiro",
     "pais": "Cabo Verde",
@@ -1427,7 +1427,7 @@
   },
   {
     "id": 70,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-103",
     "nome": "Yannick Semedo",
     "pais": "Cabo Verde",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": 71,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-104",
     "nome": "Jovane Cabral",
     "pais": "Cabo Verde",
@@ -1455,7 +1455,7 @@
   },
   {
     "id": 72,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-105",
     "nome": "Dailon Livramento",
     "pais": "Cabo Verde",
@@ -1469,7 +1469,7 @@
   },
   {
     "id": 439,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-106",
     "nome": "Luis Diaz",
     "pais": "Colômbia",
@@ -1483,7 +1483,7 @@
   },
   {
     "id": 440,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-107",
     "nome": "Team Logo",
     "pais": "Colômbia",
@@ -1497,7 +1497,7 @@
   },
   {
     "id": 441,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-108",
     "nome": "James Rodriguez",
     "pais": "Colômbia",
@@ -1511,7 +1511,7 @@
   },
   {
     "id": 73,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-109",
     "nome": "Camilo Vargas",
     "pais": "Colômbia",
@@ -1525,7 +1525,7 @@
   },
   {
     "id": 74,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-110",
     "nome": "Davinson Sanchez",
     "pais": "Colômbia",
@@ -1539,7 +1539,7 @@
   },
   {
     "id": 75,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-111",
     "nome": "Yerry Mina",
     "pais": "Colômbia",
@@ -1553,7 +1553,7 @@
   },
   {
     "id": 76,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-112",
     "nome": "Daniel Munoz",
     "pais": "Colômbia",
@@ -1567,7 +1567,7 @@
   },
   {
     "id": 77,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-113",
     "nome": "Jefferson Lerma",
     "pais": "Colômbia",
@@ -1581,7 +1581,7 @@
   },
   {
     "id": 78,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-114",
     "nome": "Richard Rios",
     "pais": "Colômbia",
@@ -1595,7 +1595,7 @@
   },
   {
     "id": 79,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-115",
     "nome": "Juan Fernando Quintero",
     "pais": "Colômbia",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": 80,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-116",
     "nome": "Jhon Arias",
     "pais": "Colômbia",
@@ -1623,7 +1623,7 @@
   },
   {
     "id": 81,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-117",
     "nome": "Luis Suarez",
     "pais": "Colômbia",
@@ -1637,7 +1637,7 @@
   },
   {
     "id": 442,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-118",
     "nome": "Ivan Pericic",
     "pais": "Croácia",
@@ -1651,7 +1651,7 @@
   },
   {
     "id": 443,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-119",
     "nome": "Team Logo",
     "pais": "Croácia",
@@ -1665,7 +1665,7 @@
   },
   {
     "id": 444,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-120",
     "nome": "Luka Modric",
     "pais": "Croácia",
@@ -1679,7 +1679,7 @@
   },
   {
     "id": 82,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-121",
     "nome": "Dominik Livakovic",
     "pais": "Croácia",
@@ -1693,7 +1693,7 @@
   },
   {
     "id": 83,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-122",
     "nome": "Duje Caleta-Car",
     "pais": "Croácia",
@@ -1707,7 +1707,7 @@
   },
   {
     "id": 84,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-123",
     "nome": "Josko Gvardiol",
     "pais": "Croácia",
@@ -1721,7 +1721,7 @@
   },
   {
     "id": 85,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-124",
     "nome": "Josip Stanisic",
     "pais": "Croácia",
@@ -1735,7 +1735,7 @@
   },
   {
     "id": 86,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-125",
     "nome": "Mateo Kovacic",
     "pais": "Croácia",
@@ -1749,7 +1749,7 @@
   },
   {
     "id": 87,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-126",
     "nome": "Lovro Majer",
     "pais": "Croácia",
@@ -1763,7 +1763,7 @@
   },
   {
     "id": 88,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-127",
     "nome": "Mario Palasic",
     "pais": "Croácia",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": 89,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-128",
     "nome": "Ante Budimir",
     "pais": "Croácia",
@@ -1791,7 +1791,7 @@
   },
   {
     "id": 90,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-129",
     "nome": "Andrej Kramaric",
     "pais": "Croácia",
@@ -1805,7 +1805,7 @@
   },
   {
     "id": 445,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-130",
     "nome": "Jurien Gaari",
     "pais": "Curaçao",
@@ -1819,7 +1819,7 @@
   },
   {
     "id": 446,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-131",
     "nome": "Team Logo",
     "pais": "Curaçao",
@@ -1833,7 +1833,7 @@
   },
   {
     "id": 447,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-132",
     "nome": "Leandro Bacuna",
     "pais": "Curaçao",
@@ -1847,7 +1847,7 @@
   },
   {
     "id": 91,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-133",
     "nome": "Eloy Room",
     "pais": "Curaçao",
@@ -1861,7 +1861,7 @@
   },
   {
     "id": 92,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-134",
     "nome": "Sherel Floranus",
     "pais": "Curaçao",
@@ -1875,7 +1875,7 @@
   },
   {
     "id": 93,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-135",
     "nome": "Roshon Van Eijma",
     "pais": "Curaçao",
@@ -1889,7 +1889,7 @@
   },
   {
     "id": 94,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-136",
     "nome": "Armando Obispo",
     "pais": "Curaçao",
@@ -1903,7 +1903,7 @@
   },
   {
     "id": 95,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-137",
     "nome": "Livano Comenencia",
     "pais": "Curaçao",
@@ -1917,7 +1917,7 @@
   },
   {
     "id": 96,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-138",
     "nome": "Juninho Bacuna",
     "pais": "Curaçao",
@@ -1931,7 +1931,7 @@
   },
   {
     "id": 97,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-139",
     "nome": "Kenji Gorre",
     "pais": "Curaçao",
@@ -1945,7 +1945,7 @@
   },
   {
     "id": 98,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-140",
     "nome": "Sontje Hansen",
     "pais": "Curaçao",
@@ -1959,7 +1959,7 @@
   },
   {
     "id": 99,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-141",
     "nome": "Jearl Margaritha",
     "pais": "Curaçao",
@@ -1973,7 +1973,7 @@
   },
   {
     "id": 448,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-142",
     "nome": "Moisés Caicedo",
     "pais": "Equador",
@@ -1987,7 +1987,7 @@
   },
   {
     "id": 449,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-143",
     "nome": "Team Logo",
     "pais": "Equador",
@@ -2001,7 +2001,7 @@
   },
   {
     "id": 450,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-144",
     "nome": "Enner Valencia",
     "pais": "Equador",
@@ -2015,7 +2015,7 @@
   },
   {
     "id": 100,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-145",
     "nome": "Hernan Galindez",
     "pais": "Equador",
@@ -2029,7 +2029,7 @@
   },
   {
     "id": 101,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-146",
     "nome": "Piero Hincapie",
     "pais": "Equador",
@@ -2043,7 +2043,7 @@
   },
   {
     "id": 102,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-147",
     "nome": "Pervis Estupinan",
     "pais": "Equador",
@@ -2057,7 +2057,7 @@
   },
   {
     "id": 103,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-148",
     "nome": "Willian Pacho",
     "pais": "Equador",
@@ -2071,7 +2071,7 @@
   },
   {
     "id": 104,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-149",
     "nome": "Angelo Preciado",
     "pais": "Equador",
@@ -2085,7 +2085,7 @@
   },
   {
     "id": 105,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-150",
     "nome": "Joel Ordonez",
     "pais": "Equador",
@@ -2099,7 +2099,7 @@
   },
   {
     "id": 106,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-151",
     "nome": "Alan Franco",
     "pais": "Equador",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": 107,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-152",
     "nome": "Gonzalo Plata",
     "pais": "Equador",
@@ -2127,7 +2127,7 @@
   },
   {
     "id": 108,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-153",
     "nome": "Kevin Rodriguez",
     "pais": "Equador",
@@ -2141,7 +2141,7 @@
   },
   {
     "id": 451,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-154",
     "nome": "Omar Marmoush",
     "pais": "Egito",
@@ -2155,7 +2155,7 @@
   },
   {
     "id": 452,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-155",
     "nome": "Team Logo",
     "pais": "Egito",
@@ -2169,7 +2169,7 @@
   },
   {
     "id": 453,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-156",
     "nome": "Mohamed Salah",
     "pais": "Egito",
@@ -2183,7 +2183,7 @@
   },
   {
     "id": 109,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-157",
     "nome": "Mohamed El Shenawy",
     "pais": "Egito",
@@ -2197,7 +2197,7 @@
   },
   {
     "id": 110,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-158",
     "nome": "Mohamed Hany",
     "pais": "Egito",
@@ -2211,7 +2211,7 @@
   },
   {
     "id": 111,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-159",
     "nome": "Mohamed Abdelmonem",
     "pais": "Egito",
@@ -2225,7 +2225,7 @@
   },
   {
     "id": 112,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-160",
     "nome": "Ramy Rabia",
     "pais": "Egito",
@@ -2239,7 +2239,7 @@
   },
   {
     "id": 113,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-161",
     "nome": "Marwan Attia",
     "pais": "Egito",
@@ -2253,7 +2253,7 @@
   },
   {
     "id": 114,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-162",
     "nome": "Zizo",
     "pais": "Egito",
@@ -2267,7 +2267,7 @@
   },
   {
     "id": 115,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-163",
     "nome": "Hamdy Fathy",
     "pais": "Egito",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": 116,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-164",
     "nome": "Mostafa Mohamed",
     "pais": "Egito",
@@ -2295,7 +2295,7 @@
   },
   {
     "id": 117,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-165",
     "nome": "Trezeguet",
     "pais": "Egito",
@@ -2309,7 +2309,7 @@
   },
   {
     "id": 454,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-166",
     "nome": "Jude Bellingham",
     "pais": "Inglaterra",
@@ -2323,7 +2323,7 @@
   },
   {
     "id": 455,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-167",
     "nome": "Team Logo",
     "pais": "Inglaterra",
@@ -2337,7 +2337,7 @@
   },
   {
     "id": 456,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-168",
     "nome": "Harry Kane",
     "pais": "Inglaterra",
@@ -2351,7 +2351,7 @@
   },
   {
     "id": 118,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-169",
     "nome": "Jordan Pickford",
     "pais": "Inglaterra",
@@ -2365,7 +2365,7 @@
   },
   {
     "id": 119,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-170",
     "nome": "Reece James",
     "pais": "Inglaterra",
@@ -2379,7 +2379,7 @@
   },
   {
     "id": 120,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-171",
     "nome": "John Stones",
     "pais": "Inglaterra",
@@ -2393,7 +2393,7 @@
   },
   {
     "id": 121,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-172",
     "nome": "Declain Rice",
     "pais": "Inglaterra",
@@ -2407,7 +2407,7 @@
   },
   {
     "id": 122,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-173",
     "nome": "Jordan Henderson",
     "pais": "Inglaterra",
@@ -2421,7 +2421,7 @@
   },
   {
     "id": 123,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-174",
     "nome": "Phil Foden",
     "pais": "Inglaterra",
@@ -2435,7 +2435,7 @@
   },
   {
     "id": 124,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-175",
     "nome": "Bukayo Saka",
     "pais": "Inglaterra",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": 125,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-176",
     "nome": "Cole Palmer",
     "pais": "Inglaterra",
@@ -2463,7 +2463,7 @@
   },
   {
     "id": 126,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-177",
     "nome": "Marcus Rashford",
     "pais": "Inglaterra",
@@ -2477,7 +2477,7 @@
   },
   {
     "id": 457,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-178",
     "nome": "Ousmane Dembele",
     "pais": "França",
@@ -2491,7 +2491,7 @@
   },
   {
     "id": 458,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-179",
     "nome": "Team Logo",
     "pais": "França",
@@ -2505,7 +2505,7 @@
   },
   {
     "id": 459,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-180",
     "nome": "Kylian Mbappe",
     "pais": "França",
@@ -2519,7 +2519,7 @@
   },
   {
     "id": 127,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-181",
     "nome": "Mike Maignan",
     "pais": "França",
@@ -2533,7 +2533,7 @@
   },
   {
     "id": 128,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-182",
     "nome": "William Saliba",
     "pais": "França",
@@ -2547,7 +2547,7 @@
   },
   {
     "id": 129,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-183",
     "nome": "Jules Kounde",
     "pais": "França",
@@ -2561,7 +2561,7 @@
   },
   {
     "id": 130,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-184",
     "nome": "Theo Hernandez",
     "pais": "França",
@@ -2575,7 +2575,7 @@
   },
   {
     "id": 131,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-185",
     "nome": "Aurelien Tchouameni",
     "pais": "França",
@@ -2589,7 +2589,7 @@
   },
   {
     "id": 132,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-186",
     "nome": "Eduardo Camavinga",
     "pais": "França",
@@ -2603,7 +2603,7 @@
   },
   {
     "id": 133,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-187",
     "nome": "Bradley Barcola",
     "pais": "França",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": 134,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-188",
     "nome": "Marcus Thuram",
     "pais": "França",
@@ -2631,7 +2631,7 @@
   },
   {
     "id": 135,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-189",
     "nome": "Randal Kolo Muani",
     "pais": "França",
@@ -2645,7 +2645,7 @@
   },
   {
     "id": 460,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-190",
     "nome": "Jamal Musiala",
     "pais": "Alemanha",
@@ -2659,7 +2659,7 @@
   },
   {
     "id": 461,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-191",
     "nome": "Team Logo",
     "pais": "Alemanha",
@@ -2673,7 +2673,7 @@
   },
   {
     "id": 462,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-192",
     "nome": "Joshua Kimmich",
     "pais": "Alemanha",
@@ -2687,7 +2687,7 @@
   },
   {
     "id": 136,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-193",
     "nome": "Marc Andre Ter Stegen",
     "pais": "Alemanha",
@@ -2701,7 +2701,7 @@
   },
   {
     "id": 137,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-194",
     "nome": "Antonio Rudiger",
     "pais": "Alemanha",
@@ -2715,7 +2715,7 @@
   },
   {
     "id": 138,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-195",
     "nome": "Jonathan Tah",
     "pais": "Alemanha",
@@ -2729,7 +2729,7 @@
   },
   {
     "id": 139,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-196",
     "nome": "Felix Nmecha",
     "pais": "Alemanha",
@@ -2743,7 +2743,7 @@
   },
   {
     "id": 140,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-197",
     "nome": "Leo Goretzka",
     "pais": "Alemanha",
@@ -2757,7 +2757,7 @@
   },
   {
     "id": 141,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-198",
     "nome": "Florian Wirtz",
     "pais": "Alemanha",
@@ -2771,7 +2771,7 @@
   },
   {
     "id": 142,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-199",
     "nome": "Serge Gnabry",
     "pais": "Alemanha",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": 143,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-200",
     "nome": "Kai Havertz",
     "pais": "Alemanha",
@@ -2799,7 +2799,7 @@
   },
   {
     "id": 144,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-201",
     "nome": "Leroy Sane",
     "pais": "Alemanha",
@@ -2813,7 +2813,7 @@
   },
   {
     "id": 463,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-202",
     "nome": "Thomas Partey",
     "pais": "Gana",
@@ -2827,7 +2827,7 @@
   },
   {
     "id": 464,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-203",
     "nome": "Team Logo",
     "pais": "Gana",
@@ -2841,7 +2841,7 @@
   },
   {
     "id": 465,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-204",
     "nome": "Mohammed Kudus",
     "pais": "Gana",
@@ -2855,7 +2855,7 @@
   },
   {
     "id": 145,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-205",
     "nome": "Lawrence Ati Zigi",
     "pais": "Gana",
@@ -2869,7 +2869,7 @@
   },
   {
     "id": 146,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-206",
     "nome": "Alidu Seidu",
     "pais": "Gana",
@@ -2883,7 +2883,7 @@
   },
   {
     "id": 147,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-207",
     "nome": "Alexander Djiku",
     "pais": "Gana",
@@ -2897,7 +2897,7 @@
   },
   {
     "id": 148,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-208",
     "nome": "Gideon Mensah",
     "pais": "Gana",
@@ -2911,7 +2911,7 @@
   },
   {
     "id": 149,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-209",
     "nome": "Caleb Yirenkyi",
     "pais": "Gana",
@@ -2925,7 +2925,7 @@
   },
   {
     "id": 150,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-210",
     "nome": "Abdul Issahaku Fatawu",
     "pais": "Gana",
@@ -2939,7 +2939,7 @@
   },
   {
     "id": 151,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-211",
     "nome": "Kamaldeen Sulemana",
     "pais": "Gana",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": 152,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-212",
     "nome": "Jordan Ayew",
     "pais": "Gana",
@@ -2967,7 +2967,7 @@
   },
   {
     "id": 153,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-213",
     "nome": "Antoine Semenyo",
     "pais": "Gana",
@@ -2981,7 +2981,7 @@
   },
   {
     "id": 466,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-214",
     "nome": "Frantzdy Pierrot",
     "pais": "Haiti",
@@ -2995,7 +2995,7 @@
   },
   {
     "id": 467,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-215",
     "nome": "Team Logo",
     "pais": "Haiti",
@@ -3009,7 +3009,7 @@
   },
   {
     "id": 468,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-216",
     "nome": "Duckens Nazon",
     "pais": "Haiti",
@@ -3023,7 +3023,7 @@
   },
   {
     "id": 154,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-217",
     "nome": "Johny Placide",
     "pais": "Haiti",
@@ -3037,7 +3037,7 @@
   },
   {
     "id": 155,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-218",
     "nome": "Ricardo Ade",
     "pais": "Haiti",
@@ -3051,7 +3051,7 @@
   },
   {
     "id": 156,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-219",
     "nome": "Carlens Arcus",
     "pais": "Haiti",
@@ -3065,7 +3065,7 @@
   },
   {
     "id": 157,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-220",
     "nome": "Hannes Delcroix",
     "pais": "Haiti",
@@ -3079,7 +3079,7 @@
   },
   {
     "id": 158,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-221",
     "nome": "Leverton Pierre",
     "pais": "Haiti",
@@ -3093,7 +3093,7 @@
   },
   {
     "id": 159,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-222",
     "nome": "Danley Jean Jacques",
     "pais": "Haiti",
@@ -3107,7 +3107,7 @@
   },
   {
     "id": 160,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-223",
     "nome": "Jean Ricner Bellegarde",
     "pais": "Haiti",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": 161,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-224",
     "nome": "Ruben Providence",
     "pais": "Haiti",
@@ -3135,7 +3135,7 @@
   },
   {
     "id": 162,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-225",
     "nome": "Don Deedson Louicius",
     "pais": "Haiti",
@@ -3149,7 +3149,7 @@
   },
   {
     "id": 469,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-226",
     "nome": "Mehdi Taremi",
     "pais": "Iran",
@@ -3163,7 +3163,7 @@
   },
   {
     "id": 470,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-227",
     "nome": "Team Logo",
     "pais": "Iran",
@@ -3177,7 +3177,7 @@
   },
   {
     "id": 471,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-228",
     "nome": "Sardar Azmoun",
     "pais": "Iran",
@@ -3191,7 +3191,7 @@
   },
   {
     "id": 163,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-229",
     "nome": "Alireza Beiranvand",
     "pais": "Iran",
@@ -3205,7 +3205,7 @@
   },
   {
     "id": 164,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-230",
     "nome": "Shoja Khalilzadeh",
     "pais": "Iran",
@@ -3219,7 +3219,7 @@
   },
   {
     "id": 165,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-231",
     "nome": "Milad Mohammadi",
     "pais": "Iran",
@@ -3233,7 +3233,7 @@
   },
   {
     "id": 166,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-232",
     "nome": "Ramin Rezaeian",
     "pais": "Iran",
@@ -3247,7 +3247,7 @@
   },
   {
     "id": 167,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-233",
     "nome": "Hossein Kanaani",
     "pais": "Iran",
@@ -3261,7 +3261,7 @@
   },
   {
     "id": 168,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-234",
     "nome": "Saeid Ezatolahi",
     "pais": "Iran",
@@ -3275,7 +3275,7 @@
   },
   {
     "id": 169,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-235",
     "nome": "Saman Ghoddos",
     "pais": "Iran",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": 170,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-236",
     "nome": "Mohammad Mohebi",
     "pais": "Iran",
@@ -3303,7 +3303,7 @@
   },
   {
     "id": 171,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-237",
     "nome": "Alireza Jahanbakhsh",
     "pais": "Iran",
@@ -3317,7 +3317,7 @@
   },
   {
     "id": 472,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-238",
     "nome": "Franck Kessie",
     "pais": "Costa do Marfim",
@@ -3331,7 +3331,7 @@
   },
   {
     "id": 473,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-239",
     "nome": "Team Logo",
     "pais": "Costa do Marfim",
@@ -3345,7 +3345,7 @@
   },
   {
     "id": 474,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-240",
     "nome": "Sebastien Haller",
     "pais": "Costa do Marfim",
@@ -3359,7 +3359,7 @@
   },
   {
     "id": 172,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-241",
     "nome": "Yahia Fofana",
     "pais": "Costa do Marfim",
@@ -3373,7 +3373,7 @@
   },
   {
     "id": 173,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-242",
     "nome": "Ghislain Konan",
     "pais": "Costa do Marfim",
@@ -3387,7 +3387,7 @@
   },
   {
     "id": 174,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-243",
     "nome": "Odilon Kossounou",
     "pais": "Costa do Marfim",
@@ -3401,7 +3401,7 @@
   },
   {
     "id": 175,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-244",
     "nome": "Evan N'Dicka",
     "pais": "Costa do Marfim",
@@ -3415,7 +3415,7 @@
   },
   {
     "id": 176,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-245",
     "nome": "Wilfried Singo",
     "pais": "Costa do Marfim",
@@ -3429,7 +3429,7 @@
   },
    {
     "id": 177,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-246",
     "nome": "Ibrahim Sangaré",
     "pais": "Costa do Marfim",
@@ -3443,7 +3443,7 @@
   },
   {
     "id": 178,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-247",
     "nome": "Nicolas Pepe",
     "pais": "Costa do Marfim",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": 179,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-248",
     "nome": "Simon Adingra",
     "pais": "Costa do Marfim",
@@ -3471,7 +3471,7 @@
   },
   {
     "id": 180,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-249",
     "nome": "Oumar Diakite",
     "pais": "Costa do Marfim",
@@ -3485,7 +3485,7 @@
   },
   {
     "id": 475,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-250",
     "nome": "Takumi Minamino",
     "pais": "Japão",
@@ -3499,7 +3499,7 @@
   },
   {
     "id": 476,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-251",
     "nome": "Team Logo",
     "pais": "Japão",
@@ -3513,7 +3513,7 @@
   },
   {
     "id": 477,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-252",
     "nome": "Takefusa Kubo",
     "pais": "Japão",
@@ -3527,7 +3527,7 @@
   },
   {
     "id": 181,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-253",
     "nome": "Zion Suzuki",
     "pais": "Japão",
@@ -3541,7 +3541,7 @@
   },
   {
     "id": 182,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-254",
     "nome": "Tsuyoshi Watanabe",
     "pais": "Japão",
@@ -3555,7 +3555,7 @@
   },
   {
     "id": 183,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-255",
     "nome": "Kaishu Sano",
     "pais": "Japão",
@@ -3569,7 +3569,7 @@
   },
   {
     "id": 184,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-256",
     "nome": "Ao Tanaka",
     "pais": "Japão",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": 185,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-257",
     "nome": "Daichi Kamada",
     "pais": "Japão",
@@ -3597,7 +3597,7 @@
   },
   {
     "id": 186,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-258",
     "nome": "Ritsu Doan",
     "pais": "Japão",
@@ -3611,7 +3611,7 @@
   },
   {
     "id": 187,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-259",
     "nome": "Keito Nakamura",
     "pais": "Japão",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": 188,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-260",
     "nome": "Shuto Machino",
     "pais": "Japão",
@@ -3639,7 +3639,7 @@
   },
   {
     "id": 189,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-261",
     "nome": "Ayase Ueda",
     "pais": "Japão",
@@ -3653,7 +3653,7 @@
   },
   {
     "id": 478,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-262",
     "nome": "Yazan Al Naimat",
     "pais": "Jordânia",
@@ -3667,7 +3667,7 @@
   },
   {
     "id": 479,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-263",
     "nome": "Team Logo",
     "pais": "Jordânia",
@@ -3681,7 +3681,7 @@
   },
   {
     "id": 480,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-264",
     "nome": "Musa Al Taamari",
     "pais": "Jordânia",
@@ -3695,7 +3695,7 @@
   },
   {
     "id": 190,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-265",
     "nome": "Yazeed Abulaila",
     "pais": "Jordânia",
@@ -3709,7 +3709,7 @@
   },
   {
     "id": 191,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-266",
     "nome": "Mohammad Abu Hashish",
     "pais": "Jordânia",
@@ -3723,7 +3723,7 @@
   },
   {
     "id": 192,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-267",
     "nome": "Yazan Al Arab",
     "pais": "Jordânia",
@@ -3737,7 +3737,7 @@
   },
   {
     "id": 193,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-268",
     "nome": "Abdallah Nasib",
     "pais": "Jordânia",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": 194,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-269",
     "nome": "Ibrahim Saadeh",
     "pais": "Jordânia",
@@ -3765,7 +3765,7 @@
   },
   {
     "id": 195,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-270",
     "nome": "Nizar Al Rashdan",
     "pais": "Jordânia",
@@ -3779,7 +3779,7 @@
   },
   {
     "id": 196,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-271",
     "nome": "Noor Al Rawabdeh",
     "pais": "Jordânia",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": 197,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-272",
     "nome": "Mahmoud Al Mardi",
     "pais": "Jordânia",
@@ -3807,7 +3807,7 @@
   },
   {
     "id": 198,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-273",
     "nome": "Ali Olwan",
     "pais": "Jordânia",
@@ -3821,7 +3821,7 @@
   },
   {
     "id": 481,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-274",
     "nome": "Minjae Kim",
     "pais": "Coréia do Sul",
@@ -3835,7 +3835,7 @@
   },
   {
     "id": 482,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-275",
     "nome": "Team Logo",
     "pais": "Coréia do Sul",
@@ -3849,7 +3849,7 @@
   },
   {
     "id": 483,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-276",
     "nome": "Heungmin Son",
     "pais": "Coréia do Sul",
@@ -3863,7 +3863,7 @@
   },
   {
     "id": 199,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-277",
     "nome": "Hyeonwoo Jo",
     "pais": "Coréia do Sul",
@@ -3877,7 +3877,7 @@
   },
   {
     "id": 200,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-278",
     "nome": "Youngwoo Seol",
     "pais": "Coréia do Sul",
@@ -3891,7 +3891,7 @@
   },
   {
     "id": 201,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-279",
     "nome": "Yumin Cho",
     "pais": "Coréia do Sul",
@@ -3905,7 +3905,7 @@
   },
   {
     "id": 202,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-280",
     "nome": "Taeseok Lee",
     "pais": "Coréia do Sul",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": 203,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-281",
     "nome": "Inbeom Hwang",
     "pais": "Coréia do Sul",
@@ -3933,7 +3933,7 @@
   },
   {
     "id": 204,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-282",
     "nome": "Jaesung Lee",
     "pais": "Coréia do Sul",
@@ -3947,7 +3947,7 @@
   },
   {
     "id": 205,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-283",
     "nome": "Kangin Lee",
     "pais": "Coréia do Sul",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": 206,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-284",
     "nome": "Hyeongyu Oh",
     "pais": "Coréia do Sul",
@@ -3975,7 +3975,7 @@
   },
   {
     "id": 207,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-285",
     "nome": "Heechan Hwang",
     "pais": "Coréia do Sul",
@@ -3989,7 +3989,7 @@
   },
   {
     "id": 484,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-286",
     "nome": "Edson Alvarez",
     "pais": "México",
@@ -4003,7 +4003,7 @@
   },
   {
     "id": 485,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-287",
     "nome": "Team Logo",
     "pais": "México",
@@ -4017,7 +4017,7 @@
   },
   {
     "id": 486,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-288",
     "nome": "Raul Jimenez",
     "pais": "México",
@@ -4031,7 +4031,7 @@
   },
   {
     "id": 208,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-289",
     "nome": "Luis Malagon",
     "pais": "México",
@@ -4045,7 +4045,7 @@
   },
   {
     "id": 209,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-290",
     "nome": "Israel Reyes",
     "pais": "México",
@@ -4059,7 +4059,7 @@
   },
   {
     "id": 210,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-291",
     "nome": "Johan Vasquez",
     "pais": "México",
@@ -4073,7 +4073,7 @@
   },
   {
     "id": 211,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-292",
     "nome": "César Montes",
     "pais": "México",
@@ -4087,7 +4087,7 @@
   },
   {
     "id": 212,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-293",
     "nome": "Jesus Gallardo",
     "pais": "México",
@@ -4101,7 +4101,7 @@
   },
   {
     "id": 213,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-294",
     "nome": "Carlos Rodriguez",
     "pais": "México",
@@ -4115,7 +4115,7 @@
   },
   {
     "id": 214,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-295",
     "nome": "Orbelin Pineda",
     "pais": "México",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": 215,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-296",
     "nome": "Hirving Lozano",
     "pais": "México",
@@ -4143,7 +4143,7 @@
   },
   {
     "id": 216,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-297",
     "nome": "Santiago Gimenez",
     "pais": "México",
@@ -4157,7 +4157,7 @@
   },
   {
     "id": 487,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-298",
     "nome": "Youssef En-Nesyri",
     "pais": "Marrocos",
@@ -4171,7 +4171,7 @@
   },
   {
     "id": 488,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-299",
     "nome": "Team Logo",
     "pais": "Marrocos",
@@ -4185,7 +4185,7 @@
   },
   {
     "id": 489,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-300",
     "nome": "Achraf Hakimi",
     "pais": "Marrocos",
@@ -4199,7 +4199,7 @@
   },
   {
     "id": 217,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-301",
     "nome": "Yassine Bounou",
     "pais": "Marrocos",
@@ -4207,13 +4207,13 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 1.50,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/hr-301-yassine-bounou.jpg",
     "status": "Disponível"
   },
   {
     "id": 218,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-302",
     "nome": "Noussair Mazraoui",
     "pais": "Marrocos",
@@ -4227,7 +4227,7 @@
   },
   {
     "id": 219,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-303",
     "nome": "Nayef Aguerd",
     "pais": "Marrocos",
@@ -4241,7 +4241,7 @@
   },
   {
     "id": 220,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-304",
     "nome": "Sofyan Amrabat",
     "pais": "Marrocos",
@@ -4255,7 +4255,7 @@
   },
   {
     "id": 221,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-305",
     "nome": "Eliesse Ben Seghir",
     "pais": "Marrocos",
@@ -4269,7 +4269,7 @@
   },
   {
     "id": 222,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-306",
     "nome": "Ismael Saibari",
     "pais": "Marrocos",
@@ -4283,7 +4283,7 @@
   },
   {
     "id": 223,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-307",
     "nome": "Brahim Diaz",
     "pais": "Marrocos",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": 224,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-308",
     "nome": "Abde Ezzalzouli",
     "pais": "Marrocos",
@@ -4311,7 +4311,7 @@
   },
   {
     "id": 225,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-309",
     "nome": "Ayoub El Kaabi",
     "pais": "Marrocos",
@@ -4325,7 +4325,7 @@
   },
   {
     "id": 490,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-310",
     "nome": "Memphis Depay",
     "pais": "Holanda",
@@ -4339,7 +4339,7 @@
   },
   {
     "id": 491,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-311",
     "nome": "Team Logo",
     "pais": "Holanda",
@@ -4353,7 +4353,7 @@
   },
   {
     "id": 492,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-312",
     "nome": "Virgil Van Dijk",
     "pais": "Holanda",
@@ -4367,7 +4367,7 @@
   },
   {
     "id": 226,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-313",
     "nome": "Bart Verbruggen",
     "pais": "Holanda",
@@ -4381,7 +4381,7 @@
   },
   {
     "id": 227,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-314",
     "nome": "Nathan Ake",
     "pais": "Holanda",
@@ -4395,7 +4395,7 @@
   },
   {
     "id": 228,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-315",
     "nome": "Jeremie Frimpong",
     "pais": "Holanda",
@@ -4409,7 +4409,7 @@
   },
   {
     "id": 229,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-316",
     "nome": "Denzel Dumfries",
     "pais": "Holanda",
@@ -4423,7 +4423,7 @@
   },
   {
     "id": 230,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-317",
     "nome": "Tijjani Reijnders",
     "pais": "Holanda",
@@ -4437,7 +4437,7 @@
   },
   {
     "id": 231,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-318",
     "nome": "Ryan Gravenberch",
     "pais": "Holanda",
@@ -4451,7 +4451,7 @@
   },
   {
     "id": 232,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-319",
     "nome": "Cody Gakpo",
     "pais": "Holanda",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": 233,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-320",
     "nome": "Donyell Malen",
     "pais": "Holanda",
@@ -4479,7 +4479,7 @@
   },
   {
     "id": 234,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-321",
     "nome": "Wout Weghorst",
     "pais": "Holanda",
@@ -4493,7 +4493,7 @@
   },
   {
     "id": 493,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-322",
     "nome": "Marko Stamenic",
     "pais": "Nova Zelândia",
@@ -4507,7 +4507,7 @@
   },
   {
     "id": 494,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-323",
     "nome": "Team Logo",
     "pais": "Nova Zelândia",
@@ -4521,7 +4521,7 @@
   },
   {
     "id": 495,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-324",
     "nome": "Chris Wood",
     "pais": "Nova Zelândia",
@@ -4535,7 +4535,7 @@
   },
   {
     "id": 235,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-325",
     "nome": "Max Crocombe",
     "pais": "Nova Zelândia",
@@ -4549,7 +4549,7 @@
   },
   {
     "id": 236,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-326",
     "nome": "Michael Boxall",
     "pais": "Nova Zelândia",
@@ -4563,7 +4563,7 @@
   },
   {
     "id": 237,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-327",
     "nome": "Liberato Cacace",
     "pais": "Nova Zelândia",
@@ -4577,7 +4577,7 @@
   },
   {
     "id": 238,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-328",
     "nome": "Tim Payne",
     "pais": "Nova Zelândia",
@@ -4591,7 +4591,7 @@
   },
   {
     "id": 239,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-329",
     "nome": "Finn Surman",
     "pais": "Nova Zelândia",
@@ -4605,7 +4605,7 @@
   },
   {
     "id": 240,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-330",
     "nome": "Joe Bell",
     "pais": "Nova Zelândia",
@@ -4619,7 +4619,7 @@
   },
   {
     "id": 241,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-331",
     "nome": "Sarpreet Singh",
     "pais": "Nova Zelândia",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": 242,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-332",
     "nome": "Matt Garbett",
     "pais": "Nova Zelândia",
@@ -4647,7 +4647,7 @@
   },
   {
     "id": 243,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-333",
     "nome": "Elijah Just",
     "pais": "Nova Zelândia",
@@ -4661,7 +4661,7 @@
   },
   {
     "id": 496,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-334",
     "nome": "Martin Odegaard",
     "pais": "Noruega",
@@ -4675,7 +4675,7 @@
   },
   {
     "id": 497,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-335",
     "nome": "Team Logo",
     "pais": "Noruega",
@@ -4689,7 +4689,7 @@
   },
   {
     "id": 498,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-336",
     "nome": "Erling Haaland",
     "pais": "Noruega",
@@ -4703,7 +4703,7 @@
   },
   {
     "id": 244,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-337",
     "nome": "Orjan Nyland",
     "pais": "Noruega",
@@ -4717,7 +4717,7 @@
   },
   {
     "id": 245,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-338",
     "nome": "Julian Ryerson",
     "pais": "Noruega",
@@ -4731,7 +4731,7 @@
   },
   {
     "id": 246,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-339",
     "nome": "Kristoffer Vassbakk Ajer",
     "pais": "Noruega",
@@ -4745,7 +4745,7 @@
   },
   {
     "id": 247,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-340",
     "nome": "David Moller Wolfe",
     "pais": "Noruega",
@@ -4759,7 +4759,7 @@
   },
   {
     "id": 248,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-341",
     "nome": "Sander Berge",
     "pais": "Noruega",
@@ -4773,7 +4773,7 @@
   },
   {
     "id": 249,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-342",
     "nome": "Patrick Berg",
     "pais": "Noruega",
@@ -4787,7 +4787,7 @@
   },
   {
     "id": 250,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-343",
     "nome": "Antonio Nusa",
     "pais": "Noruega",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": 251,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-344",
     "nome": "Oscar Bobb",
     "pais": "Noruega",
@@ -4815,7 +4815,7 @@
   },
   {
     "id": 252,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-345",
     "nome": "Alexander Sorloth",
     "pais": "Noruega",
@@ -4829,7 +4829,7 @@
   },
   {
     "id": 499,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-346",
     "nome": "Michael Amir Murillo",
     "pais": "Panamá",
@@ -4843,7 +4843,7 @@
   },
   {
     "id": 500,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-347",
     "nome": "Team Logo",
     "pais": "Panamá",
@@ -4857,7 +4857,7 @@
   },
   {
     "id": 501,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-348",
     "nome": "Anibal Godoy",
     "pais": "Panamá",
@@ -4871,7 +4871,7 @@
   },
   {
     "id": 253,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-349",
     "nome": "Orlando Mosquera",
     "pais": "Panamá",
@@ -4885,7 +4885,7 @@
   },
   {
     "id": 254,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-350",
     "nome": "Andres Andrade",
     "pais": "Panamá",
@@ -4899,7 +4899,7 @@
   },
   {
     "id": 255,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-351",
     "nome": "Fidel Escobar",
     "pais": "Panamá",
@@ -4913,7 +4913,7 @@
   },
   {
     "id": 256,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-352",
     "nome": "Cristian Martinez",
     "pais": "Panamá",
@@ -4927,7 +4927,7 @@
   },
   {
     "id": 257,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-353",
     "nome": "Adalberto Carraquilla",
     "pais": "Panamá",
@@ -4941,7 +4941,7 @@
   },
   {
     "id": 258,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-354",
     "nome": "Edgar Barcenas",
     "pais": "Panamá",
@@ -4955,7 +4955,7 @@
   },
   {
     "id": 259,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-355",
     "nome": "José Fajardo",
     "pais": "Panamá",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": 260,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-356",
     "nome": "Ismael Diaz",
     "pais": "Panamá",
@@ -4983,7 +4983,7 @@
   },
   {
     "id": 261,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-357",
     "nome": "José Luis Rodriguez",
     "pais": "Panamá",
@@ -4997,7 +4997,7 @@
   },
   {
     "id": 502,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-358",
     "nome": "Gustavo Gomez",
     "pais": "Paraguai",
@@ -5011,7 +5011,7 @@
   },
   {
     "id": 503,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-359",
     "nome": "Team Logo",
     "pais": "Paraguai",
@@ -5025,7 +5025,7 @@
   },
   {
     "id": 504,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-360",
     "nome": "Miguel Almiron",
     "pais": "Paraguai",
@@ -5039,7 +5039,7 @@
   },
   {
     "id": 262,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-361",
     "nome": "Roberto Fernandez",
     "pais": "Paraguai",
@@ -5053,7 +5053,7 @@
   },
    {
     "id": 263,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-362",
     "nome": "Juan José Cáceres",
     "pais": "Paraguai",
@@ -5067,7 +5067,7 @@
   },
    {
     "id": 264,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-363",
     "nome": "Omar Alderete",
     "pais": "Paraguai",
@@ -5081,7 +5081,7 @@
   },
   {
     "id": 265,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-364",
     "nome": "Junior Alonso",
     "pais": "Paraguai",
@@ -5095,7 +5095,7 @@
   },
   {
     "id": 266,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-365",
     "nome": "Andres Cubas",
     "pais": "Paraguai",
@@ -5109,7 +5109,7 @@
   },
   {
     "id": 267,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-366",
     "nome": "Mathias Villasanti",
     "pais": "Paraguai",
@@ -5123,7 +5123,7 @@
   },
   {
     "id": 268,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-367",
     "nome": "Julio Enciso",
     "pais": "Paraguai",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": 269,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-368",
     "nome": "Ramon Sosa",
     "pais": "Paraguai",
@@ -5151,7 +5151,7 @@
   },
   {
     "id": 270,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-369",
     "nome": "Antonio Sanabria",
     "pais": "Paraguai",
@@ -5165,7 +5165,7 @@
   },
   {
     "id": 505,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-370",
     "nome": "Vitinha",
     "pais": "Portugal",
@@ -5179,7 +5179,7 @@
   },
   {
     "id": 506,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-371",
     "nome": "Team Logo",
     "pais": "Portugal",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": 507,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-372",
     "nome": "Cristiano Ronaldo",
     "pais": "Portugal",
@@ -5207,7 +5207,7 @@
   },
   {
     "id": 271,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-373",
     "nome": "Diogo Costa",
     "pais": "Portugal",
@@ -5221,7 +5221,7 @@
   },
   {
     "id": 272,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-374",
     "nome": "Ruben Dias",
     "pais": "Portugal",
@@ -5235,7 +5235,7 @@
   },
   {
     "id": 273,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-375",
     "nome": "Nuno Mendes",
     "pais": "Portugal",
@@ -5249,7 +5249,7 @@
   },
   {
     "id": 274,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-376",
     "nome": "Bernardo Silva",
     "pais": "Portugal",
@@ -5263,7 +5263,7 @@
   },
   {
     "id": 275,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-377",
     "nome": "Bruno Fernandes",
     "pais": "Portugal",
@@ -5277,7 +5277,7 @@
   },
   {
     "id": 276,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-378",
     "nome": "Ruben Neves",
     "pais": "Portugal",
@@ -5291,7 +5291,7 @@
   },
   {
     "id": 277,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-379",
     "nome": "Francisco Conceição",
     "pais": "Portugal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": 278,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-380",
     "nome": "Pedro Neto",
     "pais": "Portugal",
@@ -5319,7 +5319,7 @@
   },
   {
     "id": 279,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-381",
     "nome": "Rafael Leão",
     "pais": "Portugal",
@@ -5333,7 +5333,7 @@
   },
   {
     "id": 508,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-382",
     "nome": "Almoez Ali",
     "pais": "Qatar",
@@ -5347,7 +5347,7 @@
   },
   {
     "id": 509,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-383",
     "nome": "Team Logo",
     "pais": "Qatar",
@@ -5361,7 +5361,7 @@
   },
   {
     "id": 510,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-384",
     "nome": "Hasan Al-Haydos",
     "pais": "Qatar",
@@ -5375,7 +5375,7 @@
   },
   {
     "id": 280,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-385",
     "nome": "Meshaal Barsham",
     "pais": "Qatar",
@@ -5389,7 +5389,7 @@
   },
   {
     "id": 281,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-386",
     "nome": "Boualem Khoukhi",
     "pais": "Qatar",
@@ -5403,7 +5403,7 @@
   },
   {
     "id": 282,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-387",
     "nome": "Lucas Mendes",
     "pais": "Qatar",
@@ -5417,7 +5417,7 @@
   },
   {
     "id": 283,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-388",
     "nome": "Pedro Miguel",
     "pais": "Qatar",
@@ -5431,7 +5431,7 @@
   },
   {
     "id": 284,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-389",
     "nome": "Homam Al Amin",
     "pais": "Qatar",
@@ -5445,7 +5445,7 @@
   },
   {
     "id": 285,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-390",
     "nome": "Ahmed Fathi",
     "pais": "Qatar",
@@ -5459,7 +5459,7 @@
   },
   {
     "id": 286,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-391",
     "nome": "Edmilson Junior",
     "pais": "Qatar",
@@ -5473,7 +5473,7 @@
   },
    {
     "id": 287,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-392",
     "nome": "Ahmed Al Ganehi",
     "pais": "Qatar",
@@ -5487,7 +5487,7 @@
   },
   {
     "id": 288,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-393",
     "nome": "Akram Hassan Afif",
     "pais": "Qatar",
@@ -5501,7 +5501,7 @@
   },
   {
     "id": 511,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-394",
     "nome": "Feras Albrikan",
     "pais": "Arábia Saudita",
@@ -5515,7 +5515,7 @@
   },
   {
     "id": 512,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-395",
     "nome": "Team Logo",
     "pais": "Arábia Saudita",
@@ -5529,7 +5529,7 @@
   },
   {
     "id": 513,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-396",
     "nome": "Salem Aldawsari",
     "pais": "Arábia Saudita",
@@ -5543,7 +5543,7 @@
   },
   {
     "id": 289,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-397",
     "nome": "Nawaf Alaqidi",
     "pais": "Arábia Saudita",
@@ -5557,7 +5557,7 @@
   },
   {
     "id": 290,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-398",
     "nome": "Hassan Altambakti",
     "pais": "Arábia Saudita",
@@ -5571,7 +5571,7 @@
   },
   {
     "id": 291,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-399",
     "nome": "Jehad Thikri",
     "pais": "Arábia Saudita",
@@ -5585,7 +5585,7 @@
   },
   {
     "id": 292,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-400",
     "nome": "Saud Abdulhamid",
     "pais": "Arábia Saudita",
@@ -5599,7 +5599,7 @@
   },
   {
     "id": 293,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-401",
     "nome": "Nasser Aldawsari",
     "pais": "Arábia Saudita",
@@ -5613,7 +5613,7 @@
   },
   {
     "id": 294,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-402",
     "nome": "Abdullah Alkhaibari",
     "pais": "Arábia Saudita",
@@ -5627,7 +5627,7 @@
   },
   {
     "id": 295,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-403",
     "nome": "Musab Aljuwayr",
     "pais": "Arábia Saudita",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": 296,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-404",
     "nome": "Saleh Abu Alshamat",
     "pais": "Arábia Saudita",
@@ -5655,7 +5655,7 @@
   },
   {
     "id": 297,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-405",
     "nome": "Saleh Alshehri",
     "pais": "Arábia Saudita",
@@ -5669,7 +5669,7 @@
   },
   {
     "id": 514,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-406",
     "nome": "Scott McTominay",
     "pais": "Escócia",
@@ -5683,7 +5683,7 @@
   },
   {
     "id": 515,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-407",
     "nome": "Team Logo",
     "pais": "Escócia",
@@ -5697,7 +5697,7 @@
   },
   {
     "id": 516,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-408",
     "nome": "Andrew Robertson",
     "pais": "Escócia",
@@ -5711,7 +5711,7 @@
   },
   {
     "id": 298,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-409",
     "nome": "Angus Gunn",
     "pais": "Escócia",
@@ -5725,7 +5725,7 @@
   },
   {
     "id": 299,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-410",
     "nome": "Kieran Tierney",
     "pais": "Escócia",
@@ -5739,7 +5739,7 @@
   },
   {
     "id": 300,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-411",
     "nome": "Grant Hanley",
     "pais": "Escócia",
@@ -5753,7 +5753,7 @@
   },
   {
     "id": 301,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-412",
     "nome": "Billy Gilmour",
     "pais": "Escócia",
@@ -5767,7 +5767,7 @@
   },
   {
     "id": 302,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-413",
     "nome": "Lewis Ferguson",
     "pais": "Escócia",
@@ -5781,7 +5781,7 @@
   },
   {
     "id": 303,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-414",
     "nome": "Ryan Christie",
     "pais": "Escócia",
@@ -5795,7 +5795,7 @@
   },
   {
     "id": 304,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-415",
     "nome": "John McGinn",
     "pais": "Escócia",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": 305,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-416",
     "nome": "Ben Gannon Doak",
     "pais": "Escócia",
@@ -5823,7 +5823,7 @@
   },
   {
     "id": 306,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-417",
     "nome": "Che Adams",
     "pais": "Escócia",
@@ -5837,7 +5837,7 @@
   },
   {
     "id": 517,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-418",
     "nome": "Kalidou Koulibaly",
     "pais": "Senegal",
@@ -5851,7 +5851,7 @@
   },
   {
     "id": 518,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-419",
     "nome": "Team Logo",
     "pais": "Senegal",
@@ -5865,7 +5865,7 @@
   },
   {
     "id": 519,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-420",
     "nome": "Sadio Mané",
     "pais": "Senegal",
@@ -5879,7 +5879,7 @@
   },
   {
     "id": 307,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-421",
     "nome": "Edouard Mendy",
     "pais": "Senegal",
@@ -5893,7 +5893,7 @@
   },
   {
     "id": 308,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-422",
     "nome": "Moussa Niakhate",
     "pais": "Senegal",
@@ -5907,7 +5907,7 @@
   },
   {
     "id": 309,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-423",
     "nome": "El Hadji Malick Diouf",
     "pais": "Senegal",
@@ -5921,7 +5921,7 @@
   },
   {
     "id": 310,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-424",
     "nome": "Idrissa Gana Gueye",
     "pais": "Senegal",
@@ -5935,7 +5935,7 @@
   },
   {
     "id": 311,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-425",
     "nome": "Pape Matar Sarr",
     "pais": "Senegal",
@@ -5949,7 +5949,7 @@
   },
   {
     "id": 312,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-426",
     "nome": "Iliman Ndiaye",
     "pais": "Senegal",
@@ -5963,7 +5963,7 @@
   },
   {
     "id": 313,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-427",
     "nome": "Krepin Diatta",
     "pais": "Senegal",
@@ -5977,7 +5977,7 @@
   },
   {
     "id": 314,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-428",
     "nome": "Ismaila Sarr",
     "pais": "Senegal",
@@ -5991,7 +5991,7 @@
   },
   {
     "id": 315,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-429",
     "nome": "Nicolas Jackson",
     "pais": "Senegal",
@@ -6005,7 +6005,7 @@
   },
   {
     "id": 520,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-430",
     "nome": "Lyle Foster",
     "pais": "África do Sul",
@@ -6019,7 +6019,7 @@
   },
   {
     "id": 521,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-431",
     "nome": "Team Logo",
     "pais": "África do Sul",
@@ -6033,7 +6033,7 @@
   },
   {
     "id": 522,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-432",
     "nome": "Ronwen Williams",
     "pais": "África do Sul",
@@ -6047,7 +6047,7 @@
   },
   {
     "id": 316,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-433",
     "nome": "Siyabonga Ngezana",
     "pais": "África do Sul",
@@ -6061,7 +6061,7 @@
   },
   {
     "id": 317,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-434",
     "nome": "Aubrey Modiba",
     "pais": "África do Sul",
@@ -6075,7 +6075,7 @@
   },
   {
     "id": 318,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-435",
     "nome": "Mbekezeli Mbokazi",
     "pais": "África do Sul",
@@ -6089,7 +6089,7 @@
   },
   {
     "id": 319,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-436",
     "nome": "Khuliso Mudau",
     "pais": "África do Sul",
@@ -6103,7 +6103,7 @@
   },
   {
     "id": 320,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-437",
     "nome": "Teboho Mokoena",
     "pais": "África do Sul",
@@ -6117,7 +6117,7 @@
   },
   {
     "id": 321,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-438",
     "nome": "Yaya Sithole",
     "pais": "África do Sul",
@@ -6131,7 +6131,7 @@
   },
   {
     "id": 322,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-439",
     "nome": "Themba Zwane",
     "pais": "África do Sul",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": 323,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-440",
     "nome": "Oswin Appollis",
     "pais": "África do Sul",
@@ -6159,7 +6159,7 @@
   },
   {
     "id": 324,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-441",
     "nome": "Iqraam Rayners",
     "pais": "África do Sul",
@@ -6173,7 +6173,7 @@
   },
   {
     "id": 523,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-442",
     "nome": "Lamine Yamal",
     "pais": "Espanha",
@@ -6187,7 +6187,7 @@
   },
   {
     "id": 524,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-443",
     "nome": "Team Logo",
     "pais": "Espanha",
@@ -6201,7 +6201,7 @@
   },
   {
     "id": 525,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-444",
     "nome": "Rodri",
     "pais": "Espanha",
@@ -6215,7 +6215,7 @@
   },
   {
     "id": 325,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-445",
     "nome": "Unai Simon",
     "pais": "Espanha",
@@ -6229,7 +6229,7 @@
   },
   {
     "id": 326,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-446",
     "nome": "Robin Le Normand",
     "pais": "Espanha",
@@ -6243,7 +6243,7 @@
   },
   {
     "id": 327,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-447",
     "nome": "Dean Huijsen",
     "pais": "Espanha",
@@ -6257,7 +6257,7 @@
   },
   {
     "id": 328,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-448",
     "nome": "Marc Cucurella",
     "pais": "Espanha",
@@ -6271,7 +6271,7 @@
   },
   {
     "id": 329,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-449",
     "nome": "Martin Zubimendi",
     "pais": "Espanha",
@@ -6285,7 +6285,7 @@
   },
   {
     "id": 330,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-450",
     "nome": "Pedri",
     "pais": "Espanha",
@@ -6299,7 +6299,7 @@
   },
   {
     "id": 331,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-451",
     "nome": "Fabian Ruiz",
     "pais": "Espanha",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": 332,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-452",
     "nome": "Nico Williams",
     "pais": "Espanha",
@@ -6327,7 +6327,7 @@
   },
   {
     "id": 333,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-453",
     "nome": "Mikel Oyarzabal",
     "pais": "Espanha",
@@ -6341,7 +6341,7 @@
   },
   {
     "id": 526,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-454",
     "nome": "Manuel Akanji",
     "pais": "Suiça",
@@ -6355,7 +6355,7 @@
   },
   {
     "id": 527,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-455",
     "nome": "Team Logo",
     "pais": "Suiça",
@@ -6369,7 +6369,7 @@
   },
   {
     "id": 528,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-456",
     "nome": "Granit Xhaka",
     "pais": "Suiça",
@@ -6383,7 +6383,7 @@
   },
   {
     "id": 334,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-457",
     "nome": "Gregor Kobel",
     "pais": "Suiça",
@@ -6397,7 +6397,7 @@
   },
   {
     "id": 335,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-458",
     "nome": "Nico Elvedi",
     "pais": "Suiça",
@@ -6411,7 +6411,7 @@
   },
   {
     "id": 336,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-459",
     "nome": "Ricardo Rodriguez",
     "pais": "Suiça",
@@ -6425,7 +6425,7 @@
   },
   {
     "id": 337,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-460",
     "nome": "Silvan Widmer",
     "pais": "Suiça",
@@ -6439,7 +6439,7 @@
   },
   {
     "id": 338,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-461",
     "nome": "Denis Zakaria",
     "pais": "Suiça",
@@ -6453,7 +6453,7 @@
   },
   {
     "id": 339,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-462",
     "nome": "Remo Freuler",
     "pais": "Suiça",
@@ -6467,7 +6467,7 @@
   },
   {
     "id": 340,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-463",
     "nome": "Breel Embolo",
     "pais": "Suiça",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": 341,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-464",
     "nome": "Ruben Vargas",
     "pais": "Suiça",
@@ -6495,7 +6495,7 @@
   },
   {
     "id": 342,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-465",
     "nome": "Dan Ndoye",
     "pais": "Suiça",
@@ -6509,7 +6509,7 @@
   },
   {
     "id": 529,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-466",
     "nome": "Ferjani Sassi",
     "pais": "Tunísia",
@@ -6523,7 +6523,7 @@
   },
   {
     "id": 530,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-467",
     "nome": "Team Logo",
     "pais": "Tunísia",
@@ -6537,7 +6537,7 @@
   },
   {
     "id": 531,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-468",
     "nome": "Ellyes Skhiri",
     "pais": "Tunísia",
@@ -6551,7 +6551,7 @@
   },
   {
     "id": 343,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-469",
     "nome": "Aymen Dahmen",
     "pais": "Tunísia",
@@ -6565,7 +6565,7 @@
   },
   {
     "id": 344,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-470",
     "nome": "Montassar Talbi",
     "pais": "Tunísia",
@@ -6579,7 +6579,7 @@
   },
   {
     "id": 345,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-471",
     "nome": "Yassine Meriah",
     "pais": "Tunísia",
@@ -6593,7 +6593,7 @@
   },
   {
     "id": 346,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-472",
     "nome": "Ali Abdi",
     "pais": "Tunísia",
@@ -6607,7 +6607,7 @@
   },
   {
     "id": 347,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-473",
     "nome": "Aissa Laidouni",
     "pais": "Tunísia",
@@ -6621,7 +6621,7 @@
   },
   {
     "id": 348,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-474",
     "nome": "Hannibal Mejbri",
     "pais": "Tunísia",
@@ -6635,7 +6635,7 @@
   },
   {
     "id": 349,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-475",
     "nome": "Naim Sliti",
     "pais": "Tunísia",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": 350,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-476",
     "nome": "Elias Achouri",
     "pais": "Tunísia",
@@ -6663,7 +6663,7 @@
   },
   {
     "id": 351,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-477",
     "nome": "Hazem Mastouri",
     "pais": "Tunísia",
@@ -6677,7 +6677,7 @@
   },
   {
     "id": 532,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-478",
     "nome": "Weston McKennie",
     "pais": "EUA",
@@ -6691,7 +6691,7 @@
   },
   {
     "id": 533,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-479",
     "nome": "Team Logo",
     "pais": "EUA",
@@ -6705,7 +6705,7 @@
   },
   {
     "id": 534,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-480",
     "nome": "Christian Pulisic",
     "pais": "EUA",
@@ -6719,7 +6719,7 @@
   },
   {
     "id": 352,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-481",
     "nome": "Matt Freese",
     "pais": "EUA",
@@ -6733,7 +6733,7 @@
   },
   {
     "id": 353,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-482",
     "nome": "Chris Richards",
     "pais": "EUA",
@@ -6761,7 +6761,7 @@
   },
   {
     "id": 355,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-484",
     "nome": "Antonee Robinson",
     "pais": "EUA",
@@ -6775,7 +6775,7 @@
   },
   {
     "id": 356,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-485",
     "nome": "Tanner Tessmann",
     "pais": "EUA",
@@ -6789,7 +6789,7 @@
   },
   {
     "id": 357,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-486",
     "nome": "Tyler Adams",
     "pais": "EUA",
@@ -6803,7 +6803,7 @@
   },
   {
     "id": 358,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-487",
     "nome": "Timothy Weah",
     "pais": "EUA",
@@ -6817,7 +6817,7 @@
   },
   {
     "id": 359,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-488",
     "nome": "Malik Tillman",
     "pais": "EUA",
@@ -6831,7 +6831,7 @@
   },
   {
     "id": 360,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-489",
     "nome": "Folarin Balogun",
     "pais": "EUA",
@@ -6845,7 +6845,7 @@
   },
   {
     "id": 535,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-490",
     "nome": "José Maria Gimenez",
     "pais": "Uruguai",
@@ -6859,7 +6859,7 @@
   },
   {
     "id": 536,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-491",
     "nome": "Team Logo",
     "pais": "Uruguai",
@@ -6873,7 +6873,7 @@
   },
   {
     "id": 537,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-492",
     "nome": "Federico Valverde",
     "pais": "Uruguai",
@@ -6887,7 +6887,7 @@
   },
   {
     "id": 361,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-493",
     "nome": "Sergio Rochet",
     "pais": "Uruguai",
@@ -6901,7 +6901,7 @@
   },
   {
     "id": 362,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-494",
     "nome": "Ronald Araújo",
     "pais": "Uruguai",
@@ -6915,7 +6915,7 @@
   },
   {
     "id": 363,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-495",
     "nome": "Sebastian Cáceres",
     "pais": "Uruguai",
@@ -6929,7 +6929,7 @@
   },
   {
     "id": 364,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-496",
     "nome": "Mathias Oliveira",
     "pais": "Uruguai",
@@ -6943,7 +6943,7 @@
   },
   {
     "id": 365,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-497",
     "nome": "Nahitan Nandez",
     "pais": "Uruguai",
@@ -6957,7 +6957,7 @@
   },
   {
     "id": 366,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-498",
     "nome": "Rodrigo Bentancur",
     "pais": "Uruguai",
@@ -6971,7 +6971,7 @@
   },
   {
     "id": 367,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-499",
     "nome": "Manuel Ugarte",
     "pais": "Uruguai",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": 368,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-500",
     "nome": "Facundo Pellistri",
     "pais": "Uruguai",
@@ -6999,7 +6999,7 @@
   },
   {
     "id": 369,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-501",
     "nome": "Darwin Nunez",
     "pais": "Uruguai",
@@ -7013,7 +7013,7 @@
   },
   {
     "id": 538,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "FF-502",
     "nome": "Abdukodir Khusanov",
     "pais": "Uzbequistão",
@@ -7027,7 +7027,7 @@
   },
   {
     "id": 539,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TL-503",
     "nome": "Team Logo",
     "pais": "Uzbequistão",
@@ -7041,7 +7041,7 @@
   },
   {
     "id": 540,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "IC-504",
     "nome": "Eldor Shomurodov",
     "pais": "Uzbequistão",
@@ -7055,7 +7055,7 @@
   },
   {
     "id": 370,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-505",
     "nome": "Utkir Yusupov",
     "pais": "Uzbequistão",
@@ -7069,7 +7069,7 @@
   },
   {
     "id": 371,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-506",
     "nome": "Farrukh Sayfiev",
     "pais": "Uzbequistão",
@@ -7083,7 +7083,7 @@
   },
   {
     "id": 372,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-507",
     "nome": "Sherzod Nasrullaev",
     "pais": "Uzbequistão",
@@ -7097,7 +7097,7 @@
   },
   {
     "id": 373,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-508",
     "nome": "Husniddin Aliqulov",
     "pais": "Uzbequistão",
@@ -7111,7 +7111,7 @@
   },
   {
     "id": 374,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-509",
     "nome": "Rustam Ashurmatov",
     "pais": "Uzbequistão",
@@ -7125,7 +7125,7 @@
   },
   {
     "id": 375,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-510",
     "nome": "Khojiakbar Alijonov",
     "pais": "Uzbequistão",
@@ -7139,7 +7139,7 @@
   },
   {
     "id": 376,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-511",
     "nome": "Odiljon Hamrobekov",
     "pais": "Uzbequistão",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": 377,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-512",
     "nome": "Otabek Shukurov",
     "pais": "Uzbequistão",
@@ -7167,7 +7167,7 @@
   },
   {
     "id": 378,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "HR-513",
     "nome": "Abbosbek Fayzullaev",
     "pais": "Uzbequistão",
@@ -7181,7 +7181,7 @@
   },
   {
     "id": 379,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-514",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7195,7 +7195,7 @@
   },
   {
     "id": 380,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-515",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7209,7 +7209,7 @@
   },
   {
     "id": 381,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-516",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7223,7 +7223,7 @@
   },
   {
     "id": 382,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-517",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7237,7 +7237,7 @@
   },
   {
     "id": 383,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-518",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7251,7 +7251,7 @@
   },
   {
     "id": 384,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-519",
     "nome": "Contenders",
     "pais": "Repescagem",
@@ -7265,7 +7265,7 @@
   },
   {
     "id": 385,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-520",
     "nome": "Morten Hjulmand",
     "pais": "Dinamarca",
@@ -7279,7 +7279,7 @@
   },
   {
     "id": 386,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-521",
     "nome": "Pierre Emile Hojbjerg",
     "pais": "Dinamarca",
@@ -7293,7 +7293,7 @@
   },
   {
     "id": 387,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-522",
     "nome": "Christian Eriksen",
     "pais": "Dinamarca",
@@ -7307,7 +7307,7 @@
   },
   {
     "id": 388,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-523",
     "nome": "Mikkel Damsgaard",
     "pais": "Dinamarca",
@@ -7321,7 +7321,7 @@
   },
   {
     "id": 389,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-524",
     "nome": "Rasmus Hojlund",
     "pais": "Dinamarca",
@@ -7335,7 +7335,7 @@
   },
   {
     "id": 390,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-525",
     "nome": "Gianluigi Donnarumma",
     "pais": "Itália",
@@ -7349,7 +7349,7 @@
   },
   {
     "id": 391,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-526",
     "nome": "Alessandro Bastoni",
     "pais": "Itália",
@@ -7363,7 +7363,7 @@
   },
   {
     "id": 392,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-527",
     "nome": "Sandro Tonali",
     "pais": "Itália",
@@ -7377,7 +7377,7 @@
   },
   {
     "id": 393,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-528",
     "nome": "Nicolo Barella",
     "pais": "Itália",
@@ -7391,7 +7391,7 @@
   },
   {
     "id": 394,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-529",
     "nome": "Moise Kean",
     "pais": "Itália",
@@ -7405,7 +7405,7 @@
   },
   {
     "id": 395,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-530",
     "nome": "Andre Blake",
     "pais": "Jamaica",
@@ -7419,7 +7419,7 @@
   },
   {
     "id": 396,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-531",
     "nome": "Ethan Pinnock",
     "pais": "Jamaica",
@@ -7433,7 +7433,7 @@
   },
   {
     "id": 397,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-532",
     "nome": "Demarai Gray",
     "pais": "Jamaica",
@@ -7441,13 +7441,13 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 1.50,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/ctd-532-demarai-gray.jpg",
     "status": "Disponível"
   },
   {
     "id": 398,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-533",
     "nome": "Leon Bailey",
     "pais": "Jamaica",
@@ -7461,7 +7461,7 @@
   },
   {
     "id": 399,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-534",
     "nome": "Shamar Nicholson",
     "pais": "Jamaica",
@@ -7475,7 +7475,7 @@
   },
   {
     "id": 400,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-535",
     "nome": "Matty Cash",
     "pais": "Polônia",
@@ -7489,7 +7489,7 @@
   },
   {
     "id": 401,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-536",
     "nome": "Jakub Kiwior",
     "pais": "Polônia",
@@ -7503,7 +7503,7 @@
   },
   {
     "id": 402,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-537",
     "nome": "Piotr Zielinski",
     "pais": "Polônia",
@@ -7517,7 +7517,7 @@
   },
   {
     "id": 403,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-538",
     "nome": "Sebastian Szymanski",
     "pais": "Polônia",
@@ -7531,7 +7531,7 @@
   },
   {
     "id": 404,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-539",
     "nome": "Robert Lewandowski",
     "pais": "Polônia",
@@ -7545,7 +7545,7 @@
   },
   {
     "id": 405,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-540",
     "nome": "Isak Hien",
     "pais": "Suécia",
@@ -7559,7 +7559,7 @@
   },
   {
     "id": 406,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-541",
     "nome": "Dejan Kulusevski",
     "pais": "Suécia",
@@ -7573,7 +7573,7 @@
   },
   {
     "id": 407,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-542",
     "nome": "Antony Elanga",
     "pais": "Suécia",
@@ -7587,7 +7587,7 @@
   },
   {
     "id": 408,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-543",
     "nome": "Viktor Gyokeres",
     "pais": "Suécia",
@@ -7601,7 +7601,7 @@
   },
   {
     "id": 409,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-544",
     "nome": "Alexander Isak",
     "pais": "Suécia",
@@ -7615,7 +7615,7 @@
   },
   {
     "id": 410,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-545",
     "nome": "Çaglar Soyuncu",
     "pais": "Turquia",
@@ -7629,7 +7629,7 @@
   },
   {
     "id": 411,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-546",
     "nome": "Hakan Çalhanoglu",
     "pais": "Turquia",
@@ -7643,7 +7643,7 @@
   },
   {
     "id": 412,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-547",
     "nome": "Arda Guler",
     "pais": "Turquia",
@@ -7657,7 +7657,7 @@
   },
   {
     "id": 413,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-548",
     "nome": "Kenan Yildiz",
     "pais": "Turquia",
@@ -7671,7 +7671,7 @@
   },
   {
     "id": 414,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "CTD-549",
     "nome": "Kerem Akturkoglu",
     "pais": "Turquia",
@@ -7685,7 +7685,7 @@
   },
   {
     "id": 541,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-550",
     "nome": "Emiliano Martinez",
     "pais": "Argentina",
@@ -7699,7 +7699,7 @@
   },
   {
     "id": 542,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-551",
     "nome": "Thibaut Courtois",
     "pais": "Belgica",
@@ -7713,7 +7713,7 @@
   },
   {
     "id": 543,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-552",
     "nome": "Alisson",
     "pais": "Brasil",
@@ -7727,7 +7727,7 @@
   },
   {
     "id": 544,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-553",
     "nome": "Mike Maignan",
     "pais": "França",
@@ -7741,7 +7741,7 @@
   },
   {
     "id": 545,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-554",
     "nome": "Zion Suzuki",
     "pais": "Japão",
@@ -7755,7 +7755,7 @@
   },
   {
     "id": 546,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-555",
     "nome": "Yassine Bounou",
     "pais": "Marrocos",
@@ -7769,7 +7769,7 @@
   },
   {
     "id": 547,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-556",
     "nome": "Diogo Costa",
     "pais": "Portugal",
@@ -7783,7 +7783,7 @@
   },
   {
     "id": 548,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-557",
     "nome": "Unai Simon",
     "pais": "Espanha",
@@ -7797,7 +7797,7 @@
   },
   {
     "id": 549,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TK-558",
     "nome": "Gregor Kobel",
     "pais": "Suiça",
@@ -7811,7 +7811,7 @@
   },
   {
     "id": 550,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-559",
     "nome": "Eder Militão",
     "pais": "Brasil",
@@ -7825,7 +7825,7 @@
   },
   {
     "id": 551,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-560",
     "nome": "Alphonso Davies",
     "pais": "Canadá",
@@ -7839,7 +7839,7 @@
   },
   {
     "id": 552,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-561",
     "nome": "William Saliba",
     "pais": "França",
@@ -7853,7 +7853,7 @@
   },
   {
     "id": 553,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-562",
     "nome": "Antonio Rudiger",
     "pais": "Alemanha",
@@ -7867,7 +7867,7 @@
   },
   {
     "id": 554,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-563",
     "nome": "Minjae Kim",
     "pais": "Coréia do Sul",
@@ -7881,7 +7881,7 @@
   },
   {
     "id": 555,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-564",
     "nome": "Achraf Hakimi",
     "pais": "Marrocos",
@@ -7895,7 +7895,7 @@
   },
   {
     "id": 556,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-565",
     "nome": "Virgil Van Dijk",
     "pais": "Holanda",
@@ -7909,7 +7909,7 @@
   },
   {
     "id": 557,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-566",
     "nome": "Nuno Mendes",
     "pais": "Portugal",
@@ -7923,7 +7923,7 @@
   },
   {
     "id": 558,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "DR-567",
     "nome": "Dean Huijsen",
     "pais": "Espanha",
@@ -7937,7 +7937,7 @@
   },
   {
     "id": 559,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-568",
     "nome": "Enzo Fernandez",
     "pais": "Argentina",
@@ -7951,7 +7951,7 @@
   },
   {
     "id": 560,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-569",
     "nome": "Kevin de Bruyne",
     "pais": "Belgica",
@@ -7965,7 +7965,7 @@
   },
   {
     "id": 561,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-570",
     "nome": "Casimiro",
     "pais": "Brasil",
@@ -7979,7 +7979,7 @@
   },
   {
     "id": 562,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-571",
     "nome": "Luka Modric",
     "pais": "Croácia",
@@ -7993,7 +7993,7 @@
   },
   {
     "id": 563,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-572",
     "nome": "Moisés Caicedo",
     "pais": "Equador",
@@ -8007,7 +8007,7 @@
   },
   {
     "id": 564,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-573",
     "nome": "Jude Bellingham",
     "pais": "Inglaterra",
@@ -8021,7 +8021,7 @@
   },
   {
     "id": 565,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-574",
     "nome": "Aurelien Tchouameni",
     "pais": "França",
@@ -8035,7 +8035,7 @@
   },
   {
     "id": 566,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-575",
     "nome": "Florian Wirtz",
     "pais": "Alemanha",
@@ -8049,7 +8049,7 @@
   },
   {
     "id": 567,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-576",
     "nome": "Sofyan Amrabat",
     "pais": "Marrocos",
@@ -8057,13 +8057,13 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 2.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/mt-576-sofyan-amrabat.jpg",
     "status": "Disponível"
   },
   {
     "id": 568,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-577",
     "nome": "Tijjani Reijnders",
     "pais": "Holanda",
@@ -8077,7 +8077,7 @@
   },
   {
     "id": 569,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-578",
     "nome": "Martin Odegaard",
     "pais": "Noruega",
@@ -8091,7 +8091,7 @@
   },
   {
     "id": 570,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-579",
     "nome": "Vitinha",
     "pais": "Portugal",
@@ -8105,7 +8105,7 @@
   },
   {
     "id": 571,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-580",
     "nome": "Scott McTominay",
     "pais": "Escócia",
@@ -8119,7 +8119,7 @@
   },
   {
     "id": 572,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-581",
     "nome": "Rodri",
     "pais": "Espanha",
@@ -8133,7 +8133,7 @@
   },
   {
     "id": 573,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-582",
     "nome": "Pedri",
     "pais": "Espanha",
@@ -8147,7 +8147,7 @@
   },
   {
     "id": 574,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-583",
     "nome": "Granit Xhaka",
     "pais": "Suiça",
@@ -8161,7 +8161,7 @@
   },
   {
     "id": 575,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-584",
     "nome": "Tyler Adams",
     "pais": "EUA",
@@ -8175,7 +8175,7 @@
   },
   {
     "id": 576,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MM-585",
     "nome": "Federico Valverde",
     "pais": "Uruguai",
@@ -8189,7 +8189,7 @@
   },
   {
     "id": 577,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-586",
     "nome": "Julian Alvarez",
     "pais": "Argentina",
@@ -8203,7 +8203,7 @@
   },
   {
     "id": 578,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-587",
     "nome": "Romelo Lukaku",
     "pais": "Belgica",
@@ -8217,7 +8217,7 @@
   },
   {
     "id": 579,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-588",
     "nome": "Raphinha",
     "pais": "Brasil",
@@ -8231,7 +8231,7 @@
   },
   {
     "id": 580,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-589",
     "nome": "Jonathan David",
     "pais": "Canadá",
@@ -8245,7 +8245,7 @@
   },
   {
     "id": 581,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-590",
     "nome": "Luis Diaz",
     "pais": "Colômbia",
@@ -8259,7 +8259,7 @@
   },
   {
     "id": 582,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-591",
     "nome": "Andrej Kramaric",
     "pais": "Croácia",
@@ -8273,7 +8273,7 @@
   },
   {
     "id": 583,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-592",
     "nome": "Enner Valencia",
     "pais": "Equador",
@@ -8287,7 +8287,7 @@
   },
   {
     "id": 584,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-593",
     "nome": "Omar Marmoush",
     "pais": "Croácia",
@@ -8301,7 +8301,7 @@
   },
   {
     "id": 585,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-594",
     "nome": "Marcus Rashford",
     "pais": "Croácia",
@@ -8315,7 +8315,7 @@
   },
   {
     "id": 586,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-595",
     "nome": "Randal Kolo Muani",
     "pais": "França",
@@ -8329,7 +8329,7 @@
   },
   {
     "id": 587,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-596",
     "nome": "Kai Havertz",
     "pais": "Alemanha",
@@ -8343,7 +8343,7 @@
   },
   {
     "id": 588,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-597",
     "nome": "Sebastien Haller",
     "pais": "Costa do Marfim",
@@ -8357,7 +8357,7 @@
   },
   {
     "id": 589,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-598",
     "nome": "Raul Jimenez",
     "pais": "México",
@@ -8371,7 +8371,7 @@
   },
   {
     "id": 590,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-599",
     "nome": "Youssef En-Nesyri",
     "pais": "Marrocos",
@@ -8385,7 +8385,7 @@
   },
   {
     "id": 591,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-600",
     "nome": "Cody Gakpo",
     "pais": "Holanda",
@@ -8399,7 +8399,7 @@
   },
   {
     "id": 592,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-601",
     "nome": "Chris Wood",
     "pais": "Nova Zelândia",
@@ -8413,7 +8413,7 @@
   },
   {
     "id": 593,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-602",
     "nome": "Alexander Sorloth",
     "pais": "Dinamarca",
@@ -8427,7 +8427,7 @@
   },
   {
     "id": 594,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-603",
     "nome": "Nicolas Jackson",
     "pais": "Senegal",
@@ -8441,7 +8441,7 @@
   },
   {
     "id": 595,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-604",
     "nome": "Mikel Oyarzabal",
     "pais": "Espanha",
@@ -8455,7 +8455,7 @@
   },
   {
     "id": 596,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-605",
     "nome": "Breel Embolo",
     "pais": "Suiça",
@@ -8469,7 +8469,7 @@
   },
   {
     "id": 597,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-606",
     "nome": "Christian Pulisic",
     "pais": "EUA",
@@ -8483,7 +8483,7 @@
   },
   {
     "id": 598,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "GM-607",
     "nome": "Darwin Nunez",
     "pais": "Uruguai",
@@ -8497,7 +8497,7 @@
   },
   {
     "id": 599,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-608",
     "nome": "Nico Paz",
     "pais": "Argen",
@@ -8511,7 +8511,7 @@
   },
   {
     "id": 600,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-609",
     "nome": "Franco Mastantuono",
     "pais": "Argentina",
@@ -8525,7 +8525,7 @@
   },
   {
     "id": 601,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-610",
     "nome": "Zeno Debast",
     "pais": "Belgica",
@@ -8539,7 +8539,7 @@
   },
   {
     "id": 602,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-611",
     "nome": "Wesley",
     "pais": "Brasil",
@@ -8553,7 +8553,7 @@
   },
   {
     "id": 603,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-612",
     "nome": "Estevão",
     "pais": "Brasil",
@@ -8567,7 +8567,7 @@
   },
   {
     "id": 604,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-613",
     "nome": "Petar Sucic",
     "pais": "Croácia",
@@ -8581,7 +8581,7 @@
   },
   {
     "id": 605,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-614",
     "nome": "Kendry Paez",
     "pais": "Equador",
@@ -8595,7 +8595,7 @@
   },
   {
     "id": 606,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-615",
     "nome": "Morgan Rogers",
     "pais": "Inglaterra",
@@ -8609,7 +8609,7 @@
   },
   {
     "id": 607,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-616",
     "nome": "Désiré Doué",
     "pais": "França",
@@ -8623,7 +8623,7 @@
   },
   {
     "id": 608,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-617",
     "nome": "Bradley Barcola",
     "pais": "França",
@@ -8637,7 +8637,7 @@
   },
   {
     "id": 609,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-618",
     "nome": "Nick Woltemade",
     "pais": "Alemanha",
@@ -8651,7 +8651,7 @@
   },
   {
     "id": 610,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-619",
     "nome": "Xavi Simons",
     "pais": "Holanda",
@@ -8665,7 +8665,7 @@
   },
   {
     "id": 611,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-620",
     "nome": "Andreas Schjelderup",
     "pais": "Noruega",
@@ -8679,7 +8679,7 @@
   },
   {
     "id": 612,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-621",
     "nome": "Diego Gomez",
     "pais": "Paraguai",
@@ -8693,7 +8693,7 @@
   },
   {
     "id": 613,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-622",
     "nome": "João Neves",
     "pais": "Portugal",
@@ -8707,7 +8707,7 @@
   },
   {
     "id": 614,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MR-623",
     "nome": "Pau Cubarsi",
     "pais": "Espanha",
@@ -8721,7 +8721,7 @@
   },
   {
     "id": 615,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "TÇ-624",
     "nome": "Taça",
     "pais": "FIFA",
@@ -8735,7 +8735,7 @@
   },
   {
     "id": 616,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MC-625",
     "nome": "Mascote",
     "pais": "Canáda",
@@ -8749,7 +8749,7 @@
   },
   {
     "id": 617,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MC-626",
     "nome": "Mascote",
     "pais": "EUA",
@@ -8763,7 +8763,7 @@
   },
   {
     "id": 618,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MC-627",
     "nome": "Mascote",
     "pais": "México",
@@ -8777,7 +8777,7 @@
   },
   {
     "id": 619,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "ETN-628",
     "nome": "Eternos 22",
     "pais": "Argentina",
@@ -8791,7 +8791,7 @@
   },
   {
     "id": 620,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "ETN-629",
     "nome": "Eternos 22",
     "pais": "Argentina",
@@ -8805,7 +8805,7 @@
   },
   {
     "id": 621,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "ETN-630",
     "nome": "Eternos 22",
     "pais": "Argentina",
@@ -8819,7 +8819,7 @@
   },
   {
     "id": 622,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MTM-001",
     "nome": "Christian Pulisic",
     "pais": "EUA",
@@ -8833,7 +8833,7 @@
   },
   {
     "id": 623,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MTM-002",
     "nome": "Jude Bellingham",
     "pais": "Inglaterra",
@@ -8847,7 +8847,7 @@
   },
   {
     "id": 624,
-    "colecao": "worldcup2026",
+    "colecao": "Copa 2026",
     "numero": "MTM-003",
     "nome": "Ousmane Dembele",
     "pais": "França",
@@ -17171,7 +17171,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 7,
+    "estoque": 6,
     "imagem": "assets/cards/bra26-12-santos.jpg",
     "status": "Disponível"
   },
@@ -17675,7 +17675,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 2.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/bra26-es34-reinaldo.jpg",
     "status": "Disponível"
   },
@@ -17857,7 +17857,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 6,
+    "estoque": 5,
     "imagem": "assets/cards/bra26-id03-bruno-pacheco.jpg",
     "status": "Disponível"
   },
@@ -17899,7 +17899,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.50,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/bra26-id06-everton-ribeiro.jpg",
     "status": "Disponível"
   },
@@ -18151,7 +18151,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 4.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/bra26-tp04-gerson.jpg",
     "status": "Disponível"
   },
@@ -19719,7 +19719,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-069-boubacar-kamara.jpg",
     "status": "Disponível"
   },
@@ -21805,7 +21805,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 3,
+    "estoque": 2,
     "imagem": "assets/cards/ma27-218-michael-olise.jpg",
     "status": "Disponível"
   },
@@ -22155,7 +22155,7 @@
     "raridade": "Edição Limitada",
     "tipo": "Jogador",
     "preco": 12.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-243-felix-nmecha.jpg",
     "status": "Disponível"
   },
@@ -22673,7 +22673,7 @@
     "raridade": "Normal",
     "tipo": "Jogador",
     "preco": 3.00,
-    "estoque": 1,
+    "estoque": 0,
     "imagem": "assets/cards/ma27-280-mark-flekken.jpg",
     "status": "Disponível"
   },
@@ -25179,7 +25179,7 @@
     "raridade": "Edição Limitada",
     "tipo": "Jogador",
     "preco": 12.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-459-khephren-thuram.jpg",
     "status": "Disponível"
   },
@@ -25459,7 +25459,7 @@
     "raridade": "Raro",
     "tipo": "Jogador",
     "preco": 45.00,
-    "estoque": 2,
+    "estoque": 1,
     "imagem": "assets/cards/ma27-479-paolo-maldini.jpg",
     "status": "Disponível"
   },

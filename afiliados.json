@@ -110,5 +110,19 @@
   "imagem": "assets/imagens-afiliados/af-100folhas-plasticas.png",
   "link": "https://meli.la/2GjeiSM",
   "ativo": true
+  },
+  {
+  "id": 17,
+  "nome": "Pasta Premium Figurinhas Sem Folhas P/ Folhas De 20 Bolsos",
+  "imagem": "assets/imagens-afiliados/af-pastafig20bolsos.png",
+  "link": "https://meli.la/29T8Bz1",
+  "ativo": true
+  },
+  {
+  "id": 18,
+  "nome": "20 Folhas Para Figurinha 5x4 Bra Com 40 Bolsos Tecido Preto",
+  "imagem": "assets/imagens-afiliados/af-20folhasfig5x4.png",
+  "link": "https://meli.la/2TFddj5",
+  "ativo": true
   }
 ]

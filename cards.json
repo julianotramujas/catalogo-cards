@@ -8,7 +8,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 50.00,
+    "preco": 45.00,
     "estoque": 7,
     "imagem": "assets/cards/gb-001-lionel-messi.jpg",
     "status": "Disponível"
@@ -22,7 +22,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 35.00,
+    "preco": 30.00,
     "estoque": 10,
     "imagem": "assets/cards/gb-002-vinicius-junior.jpg",
     "status": "Disponível"
@@ -36,7 +36,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 35.00,
+    "preco": 30.00,
     "estoque": 8,
     "imagem": "assets/cards/gb-003-mohamed-salah.jpg",
     "status": "Disponível"
@@ -50,7 +50,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 45.00,
+    "preco": 40.00,
     "estoque": 12,
     "imagem": "assets/cards/gb-004-harry-kane.jpg",
     "status": "Disponível"
@@ -64,7 +64,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 45.00,
+    "preco": 40.00,
     "estoque": 9,
     "imagem": "assets/cards/gb-005-kylian-mbappe.jpg",
     "status": "Disponível"
@@ -78,7 +78,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 35.00,
+    "preco": 30.00,
     "estoque": 13,
     "imagem": "assets/cards/gb-006-heungmin-son.jpg",
     "status": "Disponível"
@@ -92,7 +92,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 40.00,
+    "preco": 35.00,
     "estoque": 5,
     "imagem": "assets/cards/gb-007-erling-haaland.jpg",
     "status": "Disponível"
@@ -106,7 +106,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 45.00,
+    "preco": 40.00,
     "estoque": 11,
     "imagem": "assets/cards/gb-008-cristiano-ronaldo.jpg",
     "status": "Disponível"
@@ -120,7 +120,7 @@
     "categoria": "Copa 2026",
     "raridade": "Especial",
     "tipo": "Jogador",
-    "preco": 50.00,
+    "preco": 45.00,
     "estoque": 7,
     "imagem": "assets/cards/gb-009-lamine-yamal.jpg",
     "status": "Disponível"

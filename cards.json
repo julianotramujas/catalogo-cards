@@ -8728,7 +8728,7 @@
     "categoria": "Copa 2026",
     "raridade": "Raro",
     "tipo": "Jogador",
-    "preco": 70.00,
+    "preco": 50.00,
     "estoque": 8,
     "imagem": "assets/cards/mt-624-taça.jpg",
     "status": "Disponível"
@@ -8784,7 +8784,7 @@
     "categoria": "Copa 2026",
     "raridade": "Raro",
     "tipo": "Jogador",
-    "preco": 70.00,
+    "preco": 50.00,
     "estoque": 10,
     "imagem": "assets/cards/mtm-628-eternos.jpg",
     "status": "Disponível"
@@ -8798,7 +8798,7 @@
     "categoria": "Copa 2026",
     "raridade": "Raro",
     "tipo": "Jogador",
-    "preco": 70.00,
+    "preco": 50.00,
     "estoque": 7,
     "imagem": "assets/cards/mtm-629-eternos.jpg",
     "status": "Disponível"
@@ -8812,7 +8812,7 @@
     "categoria": "Copa 2026",
     "raridade": "Raro",
     "tipo": "Jogador",
-    "preco": 70.00,
+    "preco": 50.00,
     "estoque": 9,
     "imagem": "assets/cards/mtm-630-eternos.jpg",
     "status": "Disponível"

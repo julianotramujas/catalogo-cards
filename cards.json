@@ -8860,6 +8860,20 @@
     "status": "Disponível"
   },
   {
+    "id": 1896,
+    "colecao": "Copa 2026",
+    "numero": "MTM-004",
+    "nome": "Zidane-Pelé-Beckenbauer",
+    "pais": "Dream Box",
+    "categoria": "Cards Momentum",
+    "raridade": "Copa 26",
+    "tipo": "Jogador",
+    "preco": 250.00,
+    "estoque": 0,
+    "imagem": "assets/cards/mtm-trio-legends.png",
+    "status": "Disponível"
+  },
+  {
     "id": 772,
     "colecao": "FIFA 365 2027",
     "numero": "MOM-001",
@@ -8941,6 +8955,34 @@
     "preco": 200.00,
     "estoque": 0,
     "imagem": "assets/cards/fifa27-mom-lamine-yamal.png",
+    "status": "Disponível"
+  },
+  {
+    "id": 1897,
+    "colecao": "FIFA 365 2027",
+    "numero": "MOM-007",
+    "nome": "Konaté-Rice-Mac Allister-Haaland",
+    "pais": "Gold",
+    "categoria": "Cards Momentum",
+    "raridade": "FIFA 365 27",
+    "tipo": "Jogador",
+    "preco": 200.00,
+    "estoque": 0,
+    "imagem": "assets/cards/fifa27-mom-gold.png",
+    "status": "Disponível"
+  },
+  {
+    "id": 1898,
+    "colecao": "FIFA 365 2027",
+    "numero": "MOM-008",
+    "nome": "Lionel Messi",
+    "pais": "Argentina",
+    "categoria": "Cards Momentum",
+    "raridade": "FIFA 365 27",
+    "tipo": "Jogador",
+    "preco": 250.00,
+    "estoque": 0,
+    "imagem": "assets/cards/fifa27-mom-lionel-messi.png",
     "status": "Disponível"
   },
   {
